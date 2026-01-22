@@ -1,0 +1,1166 @@
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+                                                                                                                      
+
+[Thu Jan 22 15:05:34.232 2026] 2026-01-22_07:05:20.67201 + PATH=/sbin:/usr/sbin:/bin:/usr/bin:/usr/lib/uldpm
+[Thu Jan 22 15:05:34.234 2026] 2026-01-22_07:05:20.67428 + pwd
+[Thu Jan 22 15:05:34.237 2026] 2026-01-22_07:05:20.67631 + app_home=/home/EMV_sample
+[Thu Jan 22 15:05:34.240 2026] 2026-01-22_07:05:20.67809 + stat -c '%U' /home/EMV_sample
+[Thu Jan 22 15:05:34.246 2026] 2026-01-22_07:05:20.68672 + app_user=app-EMV_sample
+[Thu Jan 22 15:05:34.254 2026] 2026-01-22_07:05:20.68853 + stat -c '%G' /home/EMV_sample
+[Thu Jan 22 15:05:34.261 2026] 2026-01-22_07:05:20.69726 + app_group=ctos
+[Thu Jan 22 15:05:34.266 2026] 2026-01-22_07:05:20.69908 + stat -c '%u' /home/EMV_sample
+[Thu Jan 22 15:05:34.270 2026] 2026-01-22_07:05:20.70527 + app_uid=1008
+[Thu Jan 22 15:05:34.270 2026] 2026-01-22_07:05:20.70710 + stat -c '%g' /home/EMV_sample
+[Thu Jan 22 15:05:34.279 2026] 2026-01-22_07:05:20.71396 + app_gid=1000
+[Thu Jan 22 15:05:34.279 2026] 2026-01-22_07:05:20.71400 + app_workdir=/home/EMV_sample/app
+[Thu Jan 22 15:05:34.279 2026] 2026-01-22_07:05:20.71402 + app_imagedir=/home/EMV_sample/image
+[Thu Jan 22 15:05:34.279 2026] 2026-01-22_07:05:20.71404 + app_datadir=/home/EMV_sample/data
+[Thu Jan 22 15:05:34.279 2026] 2026-01-22_07:05:20.71405 + app_libdir=/home/EMV_sample/lib
+[Thu Jan 22 15:05:34.279 2026] 2026-01-22_07:05:20.71407 + app_overlay_workdir=/home/EMV_sample/overlay/work
+[Thu Jan 22 15:05:34.279 2026] 2026-01-22_07:05:20.71408 + app_name=EMV_sample
+[Thu Jan 22 15:05:34.279 2026] 2026-01-22_07:05:20.71410 + app_image=/home/EMV_sample/image/EMV_sample
+[Thu Jan 22 15:05:34.280 2026] 2026-01-22_07:05:20.71411 + app_sign=/home/EMV_sample/image/EMV_sample.sign
+[Thu Jan 22 15:05:34.280 2026] 2026-01-22_07:05:20.71413 + app_mac=/home/EMV_sample/image/EMV_sample.mac
+[Thu Jan 22 15:05:34.280 2026] 2026-01-22_07:05:20.71414 + app_exec=EMV_sample
+[Thu Jan 22 15:05:34.280 2026] 2026-01-22_07:05:20.71416 + app_error_auth=100
+[Thu Jan 22 15:05:34.280 2026] 2026-01-22_07:05:20.71417 + sv reload logproxyd
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.79984 + rm -f /home/EMV_sample/supervise/exitcode
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.80004 + rm -f /home/EMV_sample/supervise/signal
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.80006 + cat /etc/localtime/TZ
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.80008 + export 'TZ=CTT-8'
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.80009 + export 'LD_LIBRARY_PATH=/home/EMV_sample/lib'
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.80011 + basename /home/EMV_sample
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.80012 + /etc/uld/app-verify EMV_sample
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.80014 + ERROR_FLAG=0
+[Thu Jan 22 15:05:34.362 2026] 2026-01-22_07:05:20.80015 + '[' -z EMV_sample ]
+[Thu Jan 22 15:05:34.369 2026] 2026-01-22_07:05:20.80408 + '[' EMV_sample '=' --all ]
+[Thu Jan 22 15:05:34.369 2026] 2026-01-22_07:05:20.80412 + verify EMV_sample
+[Thu Jan 22 15:05:34.369 2026] 2026-01-22_07:05:20.80413 + local 'app_name=EMV_sample'
+[Thu Jan 22 15:05:34.369 2026] 2026-01-22_07:05:20.80415 + local 'app_home=/home/EMV_sample'
+[Thu Jan 22 15:05:34.369 2026] 2026-01-22_07:05:20.80416 + local 'app_workdir=/home/EMV_sample/app'
+[Thu Jan 22 15:05:34.369 2026] 2026-01-22_07:05:20.80418 + stat -c '%U' /home/EMV_sample
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81338 + local 'app_user=app-EMV_sample'
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81342 + local 'app_name=EMV_sample'
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81344 + local 'app_imagedir=/home/EMV_sample/image'
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81346 + local 'app_image=/home/EMV_sample/image/EMV_sample'
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81347 + local 'app_exec=/home/EMV_sample/app/EMV_sample'
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81349 + local 'app_sign=/home/EMV_sample/image/EMV_sample.sign'
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81350 + local 'app_mac=/home/EMV_sample/image/EMV_sample.mac'
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81352 + local 'app_entry_mac=/home/EMV_sample/image/EMV_sample.entry.mac'
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81353 + '[' '!' -d /home/EMV_sample ]
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81354 + '[' -f /home/EMV_sample/image/EMV_sample.entry.mac ]
+[Thu Jan 22 15:05:34.382 2026] 2026-01-22_07:05:20.81356 + /usr/lib/uldpm/apptool verify /home/EMV_sample/app/EMV_sample
+[Thu Jan 22 15:05:34.479 2026] 2026-01-22_07:05:20.91886 + '[' 0 -eq 1 ]
+[Thu Jan 22 15:05:34.479 2026] 2026-01-22_07:05:20.91890 + exit 0
+[Thu Jan 22 15:05:34.479 2026] 2026-01-22_07:05:20.91892 + '[' -f /home/EMV_sample/app/EMV_sample ]
+[Thu Jan 22 15:05:34.479 2026] 2026-01-22_07:05:20.91893 + '[' -x /home/EMV_sample/app/EMV_sample ]
+[Thu Jan 22 15:05:34.479 2026] 2026-01-22_07:05:20.91895 + chmod u+x /home/EMV_sample/app/EMV_sample
+[Thu Jan 22 15:05:34.494 2026] 2026-01-22_07:05:20.93393 + cd /home/EMV_sample/app
+[Thu Jan 22 15:05:34.494 2026] 2026-01-22_07:05:20.93397 + exec /etc/uld/app-trace /usr/bin/setpriv --reuid app-EMV_sample --regid ctos --init-groups --inh-caps -all,+kill,+sys_time,+net_admin,+net_raw --ambient-caps -all,+kill,+sys_time,+net_admin,+net_raw -- /usr/lib/uldpm/gdbserver-launcher ./EMV_sample
+[Thu Jan 22 15:05:34.798 2026] <07:05:22> [l2ap:]Hello (L2AP K)
+[Thu Jan 22 15:05:34.837 2026] <07:05:22> [l2ap:]Kernel not load but set debug require
+[Thu Jan 22 15:05:34.845 2026] <07:05:22> [l2ap:Req Debug Enable] 01
+[Thu Jan 22 15:05:34.845 2026] <07:05:22> [l2ap:Req Debug Port] FF
+[Thu Jan 22 15:05:34.845 2026] <07:05:22> [l2ap:INI Get FuncRd status, Rtn] -1 (0xFFFFFFFF)
+[Thu Jan 22 15:05:34.845 2026] <07:05:22> [l2ap:INI Get FuncRd status, Rtn] -1 (0xFFFFFFFF)
+[Thu Jan 22 15:05:34.845 2026] <07:05:22> [l2ap:]Loading ctosapi (redirect)...
+[Thu Jan 22 15:05:34.845 2026] <07:05:22> [l2ap:]dlsym CTOS_FunRedirectGetDevice fail
+[Thu Jan 22 15:05:34.845 2026] <07:05:22> [l2ap:]/usr/lib/ctos/libctosapi.so.1: undefined symbol: CTOS_FunRedirectGetDevice
+[Thu Jan 22 15:05:34.845 2026] <07:05:22> [l2ap:enter EMV_Initialize] 1 (0x1)
+[Thu Jan 22 15:05:34.852 2026] <07:05:22> [l2ap:Enter Create PP Table] 0 (0x0)
+[Thu Jan 22 15:05:34.856 2026] <07:05:22> [l2ap:dlopen libcaemvl2 fail kernel ID] 1 (0x1)
+[Thu Jan 22 15:05:34.863 2026] <07:05:22> [l2ap:dlopen libcaemvl2 fail kernel ID] 2 (0x2)
+[Thu Jan 22 15:05:34.868 2026] <07:05:22> [l2ap:dlopen libcaemvl2 fail kernel ID] 3 (0x3)
+[Thu Jan 22 15:05:34.875 2026] <07:05:22> [l2ap:dlopen libcaemvl2 fail kernel ID] 4 (0x4)
+[Thu Jan 22 15:05:34.878 2026] <07:05:22> [l2ap:dlopen libcaemvl2 fail kernel ID] 5 (0x5)
+[Thu Jan 22 15:05:34.889 2026] <07:05:22> [l2ap:dll_initialize ret] 0 (0x0)
+[Thu Jan 22 15:05:34.891 2026] <07:05:22> [l2ap:p_ctos_K_DeviceInfoGet fail] 1 (0x1)
+[Thu Jan 22 15:05:34.900 2026] <07:05:22> [l2ap:/usr/lib/ctos/libctosapi.so.1: undefined symbol: K_DeviceInfoGet] 2 (0x2)
+[Thu Jan 22 15:05:34.903 2026] <07:05:22> [l2ap:dlopen libcakms fail] 2 (0x2)
+[Thu Jan 22 15:05:34.906 2026] <07:05:22> [l2ap:libcakms.so: cannot open shared object file: No such file or directory] 2 (0x2)
+[Thu Jan 22 15:05:34.909 2026] <07:05:22> [l2ap:ctosapi p_kms_INTERNAL_GetOfflinePINBlock fail] 1 (0x1)
+[Thu Jan 22 15:05:34.920 2026] <07:05:22> [l2ap:/usr/lib/ctos/libctosapi.so.1: undefined symbol: INTERNAL_GetOfflinePINBlock] 2 (0x2)
+[Thu Jan 22 15:05:34.923 2026] <07:05:22> [l2: ]Hello (L2 K)
+[Thu Jan 22 15:05:34.934 2026] <07:05:22> [l2: Enter PP_SpecialEventRegister, EventID] 208 (0xD0)
+[Thu Jan 22 15:05:34.937 2026] <07:05:22> [l2: Enter PP_SpecialEventRegister, EventID] 8 (0x8)
+[Thu Jan 22 15:05:34.941 2026] <07:05:22> [l2: Enter PP_SpecialEventRegister, EventID] 20 (0x14)
+[Thu Jan 22 15:05:34.952 2026] <07:05:22> [l2: Enter PP_iSetTagMode, Mode] 0 (0x0)
+[Thu Jan 22 15:05:34.956 2026] <07:05:22> [l2ap:  PP_EMV_Reset after] 1 (0x1)
+[Thu Jan 22 15:05:34.961 2026] <07:05:22> [l2ap: not call EMV_Initialize] 1 (0x1)
+[Thu Jan 22 15:05:34.971 2026] <07:05:22> [l2ap:enter EMV_SearchConfigActive] 1 (0x1)
+[Thu Jan 22 15:05:34.971 2026] <07:05:22> [l2ap:xml Callback Func CheckAndSet OK] 1 (0x1)
+[Thu Jan 22 15:05:34.985 2026] <07:05:22> [l2ap:  active_index] 1 (0x1)
+[Thu Jan 22 15:05:34.988 2026] <07:05:22> [l2ap:enter Read Terminal Data] 1 (0x1)
+[Thu Jan 22 15:05:35.000 2026] <07:05:22> [l2ap:enter EMV_ReadApplicationData] 1 (0x1)
+[Thu Jan 22 15:05:35.013 2026] <07:05:22> [l2ap:AID len] 7 (0x7)
+[Thu Jan 22 15:05:35.018 2026] <07:05:22> [l2ap:AID] A0000000031010
+[Thu Jan 22 15:05:35.024 2026] <07:05:22> [l2ap:AID len] 7 (0x7)
+[Thu Jan 22 15:05:35.027 2026] <07:05:22> [l2ap:AID] A0000000041010
+[Thu Jan 22 15:05:35.035 2026] <07:05:22> [l2ap:enter Set CAPK List] 1 (0x1)
+[Thu Jan 22 15:05:35.042 2026] <07:05:22> [l2ap:RID] A000009999
+[Thu Jan 22 15:05:35.053 2026] <07:05:22> [l2ap:RID] A000000004
+[Thu Jan 22 15:05:35.056 2026] <07:05:22> [l2ap:RID] A000000003
+[Thu Jan 22 15:05:35.060 2026] <07:05:22> [l2ap:CAPKGroupNum] 14 (0xE)
+[Thu Jan 22 15:05:35.071 2026] <07:05:22> [l2ap:enter EMV_SetAppList] 1 (0x1)
+[Thu Jan 22 15:05:35.074 2026] <07:05:22> [l2: ]PP_iSCDefApp In
+[Thu Jan 22 15:05:35.078 2026] <07:05:22> [l2: ]PP_iSCDefApp Out, pstData is NULL
+[Thu Jan 22 15:05:35.088 2026] <07:05:22> [l2: ]PP_iSCDefApp In
+[Thu Jan 22 15:05:35.091 2026] <07:05:22> [l2:     AID] A0000000031010
+[Thu Jan 22 15:05:35.095 2026] <07:05:22> [l2:     ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.106 2026] <07:05:22> [l2:   App Add] 0 (0x0)
+[Thu Jan 22 15:05:35.110 2026] <07:05:22> [l2:         ----------] 0 (0x0)
+[Thu Jan 22 15:05:35.110 2026] <07:05:22> [l2:         Ref] 1 (0x1)
+[Thu Jan 22 15:05:35.120 2026] <07:05:22> [l2:         AID] A0000000031010
+[Thu Jan 22 15:05:35.123 2026] <07:05:22> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.129 2026] <07:05:22> [l2: ]        ----------End
+[Thu Jan 22 15:05:35.136 2026] <07:05:22> [l2: ]PP_iSCDefApp Out
+[Thu Jan 22 15:05:35.136 2026] <07:05:22> [l2: ]PP_iSCDefApp In
+[Thu Jan 22 15:05:35.140 2026] <07:05:22> [l2:     AID] A0000000041010
+[Thu Jan 22 15:05:35.144 2026] <07:05:22> [l2:     ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.154 2026] <07:05:22> [l2:   App Add] 0 (0x0)
+[Thu Jan 22 15:05:35.157 2026] <07:05:22> [l2:         ----------] 0 (0x0)
+[Thu Jan 22 15:05:35.167 2026] <07:05:22> [l2:         Ref] 1 (0x1)
+[Thu Jan 22 15:05:35.171 2026] <07:05:22> [l2:         AID] A0000000031010
+[Thu Jan 22 15:05:35.171 2026] <07:05:22> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.171 2026] <07:05:22> [l2:         ----------] 1 (0x1)
+[Thu Jan 22 15:05:35.175 2026] <07:05:22> [l2:         Ref] 2 (0x2)
+[Thu Jan 22 15:05:35.186 2026] <07:05:22> [l2:         AID] A0000000041010
+[Thu Jan 22 15:05:35.188 2026] <07:05:22> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.194 2026] <07:05:22> [l2: ]        ----------End
+[Thu Jan 22 15:05:35.205 2026] <07:05:22> [l2: ]PP_iSCDefApp Out
+[Thu Jan 22 15:05:35.209 2026] <07:05:22> [l2: ]PP_iSCDefApp In
+[Thu Jan 22 15:05:35.209 2026] <07:05:22> [l2:     AID] A0000000651010
+[Thu Jan 22 15:05:35.209 2026] <07:05:22> [l2:     ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.219 2026] <07:05:22> [l2:   App Add] 0 (0x0)
+[Thu Jan 22 15:05:35.222 2026] <07:05:22> [l2:         ----------] 0 (0x0)
+[Thu Jan 22 15:05:35.222 2026] <07:05:22> [l2:         Ref] 1 (0x1)
+[Thu Jan 22 15:05:35.233 2026] <07:05:22> [l2:         AID] A0000000031010
+[Thu Jan 22 15:05:35.236 2026] <07:05:22> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.242 2026] <07:05:22> [l2:         ----------] 1 (0x1)
+[Thu Jan 22 15:05:35.250 2026] <07:05:22> [l2:         Ref] 2 (0x2)
+[Thu Jan 22 15:05:35.253 2026] <07:05:22> [l2:         AID] A0000000041010
+[Thu Jan 22 15:05:35.258 2026] <07:05:22> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.265 2026] <07:05:22> [l2:         ----------] 2 (0x2)
+[Thu Jan 22 15:05:35.269 2026] <07:05:22> [l2:         Ref] 3 (0x3)
+[Thu Jan 22 15:05:35.273 2026] <07:05:22> [l2:         AID] A0000000651010
+[Thu Jan 22 15:05:35.280 2026] <07:05:22> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.284 2026] <07:05:22> [l2: ]        ----------End
+[Thu Jan 22 15:05:35.288 2026] <07:05:22> [l2: ]PP_iSCDefApp Out
+[Thu Jan 22 15:05:35.294 2026] <07:05:22> [l2: ]PP_iSCDefApp In
+[Thu Jan 22 15:05:35.302 2026] <07:05:22> [l2:     AID] A000000099
+[Thu Jan 22 15:05:35.306 2026] <07:05:22> [l2:     ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.306 2026] <07:05:22> [l2:   App Add] 0 (0x0)
+[Thu Jan 22 15:05:35.309 2026] <07:05:22> [l2:         ----------] 0 (0x0)
+[Thu Jan 22 15:05:35.319 2026] <07:05:22> [l2:         Ref] 1 (0x1)
+[Thu Jan 22 15:05:35.322 2026] <07:05:23> [l2:         AID] A0000000031010
+[Thu Jan 22 15:05:35.325 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.333 2026] <07:05:23> [l2:         ----------] 1 (0x1)
+[Thu Jan 22 15:05:35.337 2026] <07:05:23> [l2:         Ref] 2 (0x2)
+[Thu Jan 22 15:05:35.337 2026] <07:05:23> [l2:         AID] A0000000041010
+[Thu Jan 22 15:05:35.343 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.350 2026] <07:05:23> [l2:         ----------] 2 (0x2)
+[Thu Jan 22 15:05:35.355 2026] <07:05:23> [l2:         Ref] 3 (0x3)
+[Thu Jan 22 15:05:35.358 2026] <07:05:23> [l2:         AID] A0000000651010
+[Thu Jan 22 15:05:35.369 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.372 2026] <07:05:23> [l2:         ----------] 3 (0x3)
+[Thu Jan 22 15:05:35.372 2026] <07:05:23> [l2:         Ref] 4 (0x4)
+[Thu Jan 22 15:05:35.379 2026] <07:05:23> [l2:         AID] A000000099
+[Thu Jan 22 15:05:35.383 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.386 2026] <07:05:23> [l2: ]        ----------End
+[Thu Jan 22 15:05:35.390 2026] <07:05:23> [l2: ]PP_iSCDefApp Out
+[Thu Jan 22 15:05:35.401 2026] <07:05:23> [l2: ]PP_iSCDefApp In
+[Thu Jan 22 15:05:35.407 2026] <07:05:23> [l2:     AID] A000000025
+[Thu Jan 22 15:05:35.411 2026] <07:05:23> [l2:     ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.416 2026] <07:05:23> [l2:   App Add] 0 (0x0)
+[Thu Jan 22 15:05:35.426 2026] <07:05:23> [l2:         ----------] 0 (0x0)
+[Thu Jan 22 15:05:35.433 2026] <07:05:23> [l2:         Ref] 1 (0x1)
+[Thu Jan 22 15:05:35.433 2026] <07:05:23> [l2:         AID] A0000000031010
+[Thu Jan 22 15:05:35.433 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.437 2026] <07:05:23> [l2:         ----------] 1 (0x1)
+[Thu Jan 22 15:05:35.441 2026] <07:05:23> [l2:         Ref] 2 (0x2)
+[Thu Jan 22 15:05:35.444 2026] <07:05:23> [l2:         AID] A0000000041010
+[Thu Jan 22 15:05:35.454 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.459 2026] <07:05:23> [l2:         ----------] 2 (0x2)
+[Thu Jan 22 15:05:35.459 2026] <07:05:23> [l2:         Ref] 3 (0x3)
+[Thu Jan 22 15:05:35.466 2026] <07:05:23> [l2:         AID] A0000000651010
+[Thu Jan 22 15:05:35.469 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.474 2026] <07:05:23> [l2:         ----------] 3 (0x3)
+[Thu Jan 22 15:05:35.481 2026] <07:05:23> [l2:         Ref] 4 (0x4)
+[Thu Jan 22 15:05:35.484 2026] <07:05:23> [l2:         AID] A000000099
+[Thu Jan 22 15:05:35.489 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.489 2026] <07:05:23> [l2:         ----------] 4 (0x4)
+[Thu Jan 22 15:05:35.493 2026] <07:05:23> [l2:         Ref] 5 (0x5)
+[Thu Jan 22 15:05:35.503 2026] <07:05:23> [l2:         AID] A000000025
+[Thu Jan 22 15:05:35.507 2026] <07:05:23> [l2:         ASI] 0 (0x0)
+[Thu Jan 22 15:05:35.507 2026] <07:05:23> [l2: ]        ----------End
+[Thu Jan 22 15:05:35.512 2026] <07:05:23> [l2: ]PP_iSCDefApp Out
+[Thu Jan 22 15:05:35.521 2026] <07:05:23> [l2ap:exit subEMV_Config, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:35.525 2026] <07:05:23> [l2ap:Init Parameter] 0 (0x0)
+[Thu Jan 22 15:05:35.528 2026] <07:05:23> [l2ap:exit EMV_Initialize, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:38.307 2026] <07:05:25> [l2ap:enter EMV_TxnAppSelect] 1 (0x1)
+[Thu Jan 22 15:05:38.314 2026] <07:05:26> [l2ap:VER]AX15
+[Thu Jan 22 15:05:38.320 2026] <07:05:26> [l2ap:  Go to OnDisplayShow] 1 (0x1)
+[Thu Jan 22 15:05:38.322 2026] <07:05:26> [l2ap:  OnDisplayShow NULL] 1 (0x1)
+[Thu Jan 22 15:05:38.366 2026] <07:05:26> [l2ap:  CTOS_SCResetEMV, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:38.371 2026] <07:05:26> [l2ap:  SC ATRLen] 9 (0x9)
+[Thu Jan 22 15:05:38.378 2026] <07:05:26> [l2ap:  SC ATR] 3B6500002063CB3240
+[Thu Jan 22 15:05:38.385 2026] <07:05:26> [l2: Enter PP_iGetCandidateList, puiNumItems] 20 (0x14)
+[Thu Jan 22 15:05:38.391 2026] <07:05:26> [l2: VER]A326
+[Thu Jan 22 15:05:38.402 2026] <07:05:26> [l2ap:enter APP_fGetTermData, Tag] 40768 (0x9F40)
+[Thu Jan 22 15:05:38.402 2026] <07:05:26> [l2ap:  Term Data Len] 5 (0x5)
+[Thu Jan 22 15:05:38.406 2026] <07:05:26> [l2ap:exit APP_fGetTermData, Val] F000F0A001
+[Thu Jan 22 15:05:38.412 2026] <07:05:26> [l2: iGetCandidateList] 4 (0x4)
+[Thu Jan 22 15:05:38.419 2026] <07:05:26> [l2: iGetCandidateList] 5 (0x5)
+[Thu Jan 22 15:05:38.419 2026] <07:05:26> [l2: EMV_CAS_InitData] 0 (0x0)
+[Thu Jan 22 15:05:38.423 2026] <07:05:26> [l2: EMV_CAS_InitData] 1 (0x1)
+[Thu Jan 22 15:05:38.430 2026] <07:05:26> [l2: iGetCandidateList] 6 (0x6)
+[Thu Jan 22 15:05:38.435 2026] <07:05:26> [l2: Send] 00A404000E315041592E5359532E444446303100
+[Thu Jan 22 15:05:38.504 2026] <07:05:26> [l2: Resp Len] 36 (0x24)
+[Thu Jan 22 15:05:38.514 2026] <07:05:26> [l2: Resp] 6F20840E315041592E5359532E4444463031A50E8801015F2D086672656E646565739000
+[Thu Jan 22 15:05:38.517 2026] <07:05:26> [l2: Dis_FCI of PSE] 0 (0x0)
+[Thu Jan 22 15:05:38.522 2026] <07:05:26> [l2: Send] 00B2010C00
+[Thu Jan 22 15:05:38.586 2026] <07:05:26> [l2: Resp Len] 35 (0x23)
+[Thu Jan 22 15:05:38.590 2026] <07:05:26> [l2: Resp] 701F611D4F07A000000042101050024342870101730B9F0A0800010501000000009000
+[Thu Jan 22 15:05:38.594 2026] <07:05:26> [l2: Dis_ADF 61 Rtn] 0 (0x0)
+[Thu Jan 22 15:05:38.605 2026] <07:05:26> [l2: Send] 00B2020C00
+[Thu Jan 22 15:05:38.666 2026] <07:05:26> [l2: Resp Len] 43 (0x2B)
+[Thu Jan 22 15:05:38.669 2026] <07:05:26> [l2: Resp] 702761254F07A0000000041010500A4D415354455243415244870102730B9F0A0800010501000000009000
+[Thu Jan 22 15:05:38.674 2026] <07:05:26> [l2: Dis_ADF 61 Rtn] 0 (0x0)
+[Thu Jan 22 15:05:38.681 2026] <07:05:26> [l2: Send] 00B2030C00
+[Thu Jan 22 15:05:38.705 2026] <07:05:26> [l2: Resp Len] 2 (0x2)
+[Thu Jan 22 15:05:38.710 2026] <07:05:26> [l2: Resp] 6A83
+[Thu Jan 22 15:05:38.720 2026] <07:05:26> [l2: Candidate_Index] 1 (0x1)
+[Thu Jan 22 15:05:38.724 2026] <07:05:26> [l2: EMV_CAS_SelectAP Rtn] 0 (0x0)
+[Thu Jan 22 15:05:38.732 2026] <07:05:26> [l2: iGetCandidateList] 13 (0xD)
+[Thu Jan 22 15:05:38.736 2026] <07:05:26> [l2: iGetCandidateList] 7 (0x7)
+[Thu Jan 22 15:05:38.740 2026] <07:05:26> [l2: iGetCandidateList] 8 (0x8)
+[Thu Jan 22 15:05:38.740 2026] <07:05:26> [l2: Get AID usFilterLen: ] 0 (0x0)
+[Thu Jan 22 15:05:38.748 2026] <07:05:26> [l2: pp_Candidate count] 0 (0x0)
+[Thu Jan 22 15:05:38.752 2026] <07:05:26> [l2: ==Dir_Discretionary Data==] 9F0A080001050100000000
+[Thu Jan 22 15:05:38.757 2026] <07:05:26> [l2: ==baFCIIDD Data==] 
+[Thu Jan 22 15:05:38.764 2026] <07:05:26> [l2: ====pp_stCandidate_List[i]====] A0000000041010
+[Thu Jan 22 15:05:38.768 2026] <07:05:26> [l2: Need Interac Select Behavior ?] 0 (0x0)
+[Thu Jan 22 15:05:38.768 2026] <07:05:26> [l2: isInteracAIDExist] 0 (0x0)
+[Thu Jan 22 15:05:38.773 2026] <07:05:26> [l2: isCAN] 0 (0x0)
+[Thu Jan 22 15:05:38.781 2026] <07:05:26> [l2: bPrimaryCountLastTime] 0 (0x0)
+[Thu Jan 22 15:05:38.785 2026] <07:05:26> [l2: bPrimaryCount] 0 (0x0)
+[Thu Jan 22 15:05:38.785 2026] <07:05:26> [l2: PP_CAEMV_ap_count] 1 (0x1)
+[Thu Jan 22 15:05:38.792 2026] <07:05:26> [l2: iGetCandidateList] 10 (0xA)
+[Thu Jan 22 15:05:38.803 2026] <07:05:26> [l2: iGetCandidateList] 114 (0x72)
+[Thu Jan 22 15:05:38.807 2026] <07:05:26> [l2: iGetCandidateList] 12 (0xC)
+[Thu Jan 22 15:05:38.807 2026] <07:05:26> [l2: iGetCandidateList] 113 (0x71)
+[Thu Jan 22 15:05:38.819 2026] <07:05:26> [l2: puiNumItems] 1 (0x1)
+[Thu Jan 22 15:05:38.822 2026] <07:05:26> [l2: iGetCandidateList] 9 (0x9)
+[Thu Jan 22 15:05:38.822 2026] <07:05:26> [l2ap:  PP_iGetCandidateList, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:38.829 2026] <07:05:26> [l2ap:  item_num] 1 (0x1)
+[Thu Jan 22 15:05:38.835 2026] <07:05:26> [l2ap:  Go to OnAppSelectedConfirm] 1 (0x1)
+[Thu Jan 22 15:05:38.842 2026] <07:05:26> [l2ap:  Go to OnAppSelectedConfirm, isConfirm] 0 (0x0)
+[Thu Jan 22 15:05:38.852 2026] <07:05:26> [l2ap:  Go to OnAppSelectedConfirm, Label] 4D415354455243415244
+[Thu Jan 22 15:05:39.671 2026] <07:05:27> [l2ap:  exit OnAppSelectedConfirm, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:39.681 2026] <07:05:27> [l2ap:  selectapp] 0 (0x0)
+[Thu Jan 22 15:05:39.685 2026] <07:05:27> [l2ap:  Go to OnTxnDataGet] 1 (0x1)
+[Thu Jan 22 15:05:43.661 2026] <07:05:31> [l2ap:  exit OnTxnDataGet, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:43.665 2026] <07:05:31> [l2ap:  Txn Data Version(input)] 1 (0x1)
+[Thu Jan 22 15:05:43.672 2026] <07:05:31> [l2ap:  Txn Data Version(k)] 4 (0x4)
+[Thu Jan 22 15:05:43.676 2026] <07:05:31> [l2ap:  Txn Data TxnDate ]
+[Thu Jan 22 15:05:43.685 2026] <07:05:31> [l2ap:  Txn Data TxnTime ]
+[Thu Jan 22 15:05:43.689 2026] <07:05:31> [l2ap:  Txn Data bPOSEntryMode] 0 (0x0)
+[Thu Jan 22 15:05:43.698 2026] <07:05:31> [l2ap:  Txn Type] 1 (0x1)
+[Thu Jan 22 15:05:43.701 2026] <07:05:31> [l2ap:  Txn Amount] 321 (0x141)
+[Thu Jan 22 15:05:43.708 2026] <07:05:31> [l2ap:  df_len] 7 (0x7)
+[Thu Jan 22 15:05:43.715 2026] <07:05:31> [l2ap:  df name] A0000000041010
+[Thu Jan 22 15:05:43.715 2026] <07:05:31> [l2ap:  search AID] 11 (0xB)
+[Thu Jan 22 15:05:43.719 2026] <07:05:31> [l2ap:  termdata AID 1] A0000000041010
+[Thu Jan 22 15:05:43.719 2026] <07:05:31> [l2ap:  termdata Value 1] 9F330003E0D1C89F400005F000F0A0019F1E000831323334353637385F2A000209499F1A00020792DFC0000F9F02065F2A029A039C0195059F3704DFC100039F37049F09000200029F1B0004000003E8DFC4000400000000DFC200010ADFC3000114DFC600050000000000DFC70005FC508C8800DFC80005FC508C8800DFC90005FC508C0000
+[Thu Jan 22 15:05:43.724 2026] <07:05:31> [l2ap:  EMV App Kernel 1] 0 (0x0)
+[Thu Jan 22 15:05:43.735 2026] <07:05:31> [l2ap:  PP Func Stes Index 1] 0 (0x0)
+[Thu Jan 22 15:05:43.740 2026] <07:05:31> [l2ap:enter sub TxnPreDataAdd] 
+[Thu Jan 22 15:05:43.750 2026] <07:05:31> [l2: Enter PP_iSelect_AppEx, iAppIdx] 0 (0x0)
+[Thu Jan 22 15:05:43.753 2026] <07:05:31> [l2: Send] 00A4040007A000000004101000
+[Thu Jan 22 15:05:43.840 2026] <07:05:31> [l2: Resp Len] 60 (0x3C)
+[Thu Jan 22 15:05:43.847 2026] <07:05:31> [l2: Resp] 6F388407A0000000041010A52D500A4D4153544552434152448701025F2D086672656E64656573BF0C109F4D020B199F0A0800010501000000009000
+[Thu Jan 22 15:05:43.852 2026] <07:05:31> [l2: EMV_CAS_SelectAP_FinalV2, SelRspMaxSize 0] 1 (0x1)
+[Thu Jan 22 15:05:43.857 2026] <07:05:31> [l2: ]CB_APP_FinalSelectionConfirm is null
+[Thu Jan 22 15:05:43.867 2026] <07:05:31> [l2: SelectAP Final, Fin Sel Confirm, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:43.872 2026] <07:05:31> [l2: SelectAP Final, Fin Sel Confirm, Act] 0 (0x0)
+[Thu Jan 22 15:05:43.872 2026] <07:05:31> [l2: EMV_CAS_SelectAP_FinalV2, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:43.879 2026] <07:05:31> [l2: CardDataGetEx2 Rtn] 403 (0x193)
+[Thu Jan 22 15:05:43.884 2026] <07:05:31> [l2: Get Card Data From PSE, Tag] 40760 (0x9F38)
+[Thu Jan 22 15:05:43.890 2026] <07:05:31> [l2: CardDataGetEx2 Rtn] 403 (0x193)
+[Thu Jan 22 15:05:43.901 2026] <07:05:31> [l2: 9F38 Len] 0 (0x0)
+[Thu Jan 22 15:05:43.901 2026] <07:05:31> [l2: 9F38 Val] 
+[Thu Jan 22 15:05:43.904 2026] <07:05:31> [l2ap:enter APP_fGetTermData, Tag] 65393 (0xFF71)
+[Thu Jan 22 15:05:43.904 2026] <07:05:31> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:43.910 2026] <07:05:31> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:43.916 2026] <07:05:31> [l2: Get Optional Features Capabilities fail] 1 (0x1)
+[Thu Jan 22 15:05:43.916 2026] <07:05:31> [l2: EMV_CAS_InitAppProcessingV2, Do Part] 6 (0x6)
+[Thu Jan 22 15:05:43.921 2026] <07:05:31> [l2: EMV_CAS_InitAppProcessingV2, Go GPO] 1 (0x1)
+[Thu Jan 22 15:05:43.925 2026] <07:05:31> [l2: Send] 80A8000002830000
+[Thu Jan 22 15:05:43.995 2026] <07:05:31> [l2: Resp Len] 26 (0x1A)
+[Thu Jan 22 15:05:43.999 2026] <07:05:31> [l2: Resp] 7716820239009410100101011801040020010301280102019000
+[Thu Jan 22 15:05:44.006 2026] <07:05:31> [l2: EMV_CAS_InitAppProcessingV2, Go RR] 1 (0x1)
+[Thu Jan 22 15:05:44.016 2026] <07:05:31> [l2: Send] 00B2011400
+[Thu Jan 22 15:05:44.048 2026] <07:05:31> [l2: Resp Len] 25 (0x19)
+[Thu Jan 22 15:05:44.055 2026] <07:05:31> [l2: Resp] 701557135017674250144351D27069018163470000000F9000
+[Thu Jan 22 15:05:44.063 2026] <07:05:31> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:44.067 2026] <07:05:31> [l2: Send] 00B2011C00
+[Thu Jan 22 15:05:44.325 2026] <07:05:32> [l2: Resp Len] 253 (0xFD)
+[Thu Jan 22 15:05:44.331 2026] <07:05:32> [l2: Resp] 7081F89F4681F4294F9C5A8DC62A9F2D2AFB02FB184A04A9DC6656B137B42CE9F0DD2BBA7DD66B2066FE818D597570D8808EFF2C4C3351003C2464C8C01F9BB2956FDFE50E110C8D9AC3B5F7EF55B7D0A94679A13E30AB3FA933D004746C0FC3B66573BF155553B20A739055492EC9ABDEDB247AC6E85F43C2F18673F1A2D3C0C8F053448E7E93C4191517AF62FAE4204B0CC7F43BFAEEC8FFF55AEB95129B622B38F2D614F846902E2F8BB2B4CE86AF1BD66D7D5AF146499A10C30A98901446AC3CF5504BF30C97DDD3BC2B9B2AB240E5E7CF5AB7D70CFEB2E82A9302DF2082ABCF0922D0914A2AE21EDA7CE14C9EDCCC8DBA41341FDD6EF640B19000
+[Thu Jan 22 15:05:44.335 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:44.338 2026] <07:05:32> [l2: Send] 00B2021C00
+[Thu Jan 22 15:05:44.386 2026] <07:05:32> [l2: Resp Len] 23 (0x17)
+[Thu Jan 22 15:05:44.398 2026] <07:05:32> [l2: Resp] 70139F4701039F4806227002EB63F19F49039F37049000
+[Thu Jan 22 15:05:44.401 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:44.401 2026] <07:05:32> [l2: Send] 00B2031C00
+[Thu Jan 22 15:05:44.659 2026] <07:05:32> [l2: Resp Len] 256 (0x100)
+[Thu Jan 22 15:05:44.672 2026] <07:05:32> [l2: Resp] 7081FB9081F805DED4A912787BFDCBAD7C3EAC5FE4D0095BA44FA34EB1D61357C8405EA382C10F42230F49570ADCD8E9AA10B384A9C8977E0F6CD0F60F19AF67FD236074CE4DC235D5BE51A5CB7D829406EC61776739C487B42CA128D703FEF74791C0FADFE38A90BB9F67C907C504F7E7FF0FB1FE74CA3BDA1E9714E2DFE09B81879E82571C913A2176349B46DE41960BF71A7673057BB972A7967C3F8890E6BB6869A6C0F0509B87F572C2EF0EDC8E6E889BCCA3BD159419D9DEF04714CD68184B82181A79209357FF912C2C8BF28A384D0F9ED28D7F3708B0F1428FB38AAB097CDA5A6252E7BF74DC5A9A6C3BCCD2E3DE860C437D38D3FAF88C54A1179000
+[Thu Jan 22 15:05:44.681 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:44.684 2026] <07:05:32> [l2: Send] 00B2041C00
+[Thu Jan 22 15:05:44.743 2026] <07:05:32> [l2: Resp Len] 45 (0x2D)
+[Thu Jan 22 15:05:44.747 2026] <07:05:32> [l2: Resp] 70298F01089F3201039220CF9273B1FE26899136AA7CD51D2CCA62FD02817A2D8E7DC7F338B296463E8D739000
+[Thu Jan 22 15:05:44.753 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:44.758 2026] <07:05:32> [l2: Send] 00B2012400
+[Thu Jan 22 15:05:44.858 2026] <07:05:32> [l2: Resp Len] 92 (0x5C)
+[Thu Jan 22 15:05:44.867 2026] <07:05:32> [l2: Resp] 70585F25032503015F24032706305A0850176742501443515F280202508C279F02069F03069F1A0295055F2A029A039C019F37049F35019F45029F4C089F34039F21039F7C148D12910A8A0295059F37049F4C089F02069F03069000
+[Thu Jan 22 15:05:44.869 2026] <07:05:32> [l2ap:enter APP_fGetTermData, Tag] 57152 (0xDF40)
+[Thu Jan 22 15:05:44.883 2026] <07:05:32> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:44.897 2026] <07:05:32> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:44.904 2026] <07:05:32> [l2: Go To CB_APP_ProprietaryTagOption] 1 (0x1)
+[Thu Jan 22 15:05:44.908 2026] <07:05:32> [l2: CB_APP_ProprietaryTagOption Option] 0 (0x0)
+[Thu Jan 22 15:05:44.918 2026] <07:05:32> [l2: CB_APP_ProprietaryTagOption Data] 
+[Thu Jan 22 15:05:44.920 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:44.932 2026] <07:05:32> [l2: Send] 00B2022400
+[Thu Jan 22 15:05:44.964 2026] <07:05:32> [l2: Resp Len] 9 (0x9)
+[Thu Jan 22 15:05:44.969 2026] <07:05:32> [l2: Resp] 70055F20022A2F9000
+[Thu Jan 22 15:05:44.975 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:44.985 2026] <07:05:32> [l2: Send] 00B2032400
+[Thu Jan 22 15:05:45.035 2026] <07:05:32> [l2: Resp Len] 31 (0x1F)
+[Thu Jan 22 15:05:45.046 2026] <07:05:32> [l2: Resp] 701B9F1F183831363334373030303030303030303030303030303030309000
+[Thu Jan 22 15:05:45.049 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.053 2026] <07:05:32> [l2: Send] 00B2012C00
+[Thu Jan 22 15:05:45.136 2026] <07:05:32> [l2: Resp Len] 61 (0x3D)
+[Thu Jan 22 15:05:45.140 2026] <07:05:32> [l2: Resp] 70395F3401009F0702FF008E120000000000000000420141035E0342031F039F0D05BC602480009F0E050010D800009F0F05BC602498009F4A01829000
+[Thu Jan 22 15:05:45.149 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.154 2026] <07:05:32> [l2: Send] 00B2022C00
+[Thu Jan 22 15:05:45.184 2026] <07:05:32> [l2: Resp Len] 9 (0x9)
+[Thu Jan 22 15:05:45.192 2026] <07:05:32> [l2: Resp] 70059F080200029000
+[Thu Jan 22 15:05:45.200 2026] <07:05:32> [l2: Dis RR Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.205 2026] <07:05:32> [l2: EMV_CAS_InitAppProcessingV2, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.213 2026] <07:05:32> [l2ap:  PP_iSelect_App, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.217 2026] <07:05:32> [l2ap:  In goto END, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.217 2026] <07:05:32> [l2ap:IN EMV_DataGet, Tag] 90 (0x5A)
+[Thu Jan 22 15:05:45.217 2026] <07:05:32> [l2: Enter PP_iEMVGetData, Tag] 90 (0x5A)
+[Thu Jan 22 15:05:45.224 2026] <07:05:32> [l2ap:OUT EMV_DataGet, cVal] 5017674250144351
+[Thu Jan 22 15:05:45.249 2026] <07:05:32> [l2ap:enter EMV_TxnPerform] 333 (0x14D)
+[Thu Jan 22 15:05:45.255 2026] <07:05:32> [l2ap:Partial Txn Type] 0 (0x0)
+[Thu Jan 22 15:05:45.265 2026] <07:05:32> [l2: Enter PP_iEMVGetData, Tag] 90 (0x5A)
+[Thu Jan 22 15:05:45.267 2026] <07:05:32> [l2ap:  PanLen] 8 (0x8)
+[Thu Jan 22 15:05:45.272 2026] <07:05:32> [l2ap:  Pan] 5017674250144351
+[Thu Jan 22 15:05:45.279 2026] <07:05:32> [l2: Enter PP_iEMVGetData, Tag] 132 (0x84)
+[Thu Jan 22 15:05:45.284 2026] <07:05:32> [l2ap:  df_len] 7 (0x7)
+[Thu Jan 22 15:05:45.288 2026] <07:05:32> [l2ap:  df name] A0000000041010
+[Thu Jan 22 15:05:45.294 2026] <07:05:32> [l2ap:enter APP_fGetTermData, Tag] 156 (0x9C)
+[Thu Jan 22 15:05:45.299 2026] <07:05:32> [l2ap:  Term Data Len] 1 (0x1)
+[Thu Jan 22 15:05:45.303 2026] <07:05:32> [l2ap:exit APP_fGetTermData, Val] 01
+[Thu Jan 22 15:05:45.309 2026] <07:05:32> [l2ap:  0x009C len] 1 (0x1)
+[Thu Jan 22 15:05:45.315 2026] <07:05:33> [l2ap:  0x009C] 01
+[Thu Jan 22 15:05:45.321 2026] <07:05:33> [l2ap:  perform ODA] 1 (0x1)
+[Thu Jan 22 15:05:45.321 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 57281 (0xDFC1)
+[Thu Jan 22 15:05:45.325 2026] <07:05:33> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:45.335 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 9F3704
+[Thu Jan 22 15:05:45.339 2026] <07:05:33> [l2ap:  ODA : Def DDOL Len] 3 (0x3)
+[Thu Jan 22 15:05:45.339 2026] <07:05:33> [l2ap:  ODA : Def DDOL] 9F3704
+[Thu Jan 22 15:05:45.347 2026] <07:05:33> [l2: Enter PP_iAuthentication, DefDDOL] 9F3704
+[Thu Jan 22 15:05:45.351 2026] <07:05:33> [l2: DefDDOL] 9F3704
+[Thu Jan 22 15:05:45.358 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 40755 (0x9F33)
+[Thu Jan 22 15:05:45.363 2026] <07:05:33> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:45.363 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] E0D1C8
+[Thu Jan 22 15:05:45.367 2026] <07:05:33> [l2: SS2] 0 (0x0)
+[Thu Jan 22 15:05:45.372 2026] <07:05:33> [l2: SS4] 0 (0x0)
+[Thu Jan 22 15:05:45.380 2026] <07:05:33> [l2: SS4] 1 (0x1)
+[Thu Jan 22 15:05:45.385 2026] <07:05:33> [l2: SS5] 0 (0x0)
+[Thu Jan 22 15:05:45.385 2026] <07:05:33> [l2: ]In ext_RSA_Enc
+[Thu Jan 22 15:05:45.396 2026] <07:05:33> [l2: ]Find CAPK
+[Thu Jan 22 15:05:45.402 2026] <07:05:33> [l2: CAPK keyindex] 8 (0x8)
+[Thu Jan 22 15:05:45.402 2026] <07:05:33> [l2ap:enter APP_fGetCAPK] 1 (0x1)
+[Thu Jan 22 15:05:45.406 2026] <07:05:33> [l2ap:pbRID] A000000004
+[Thu Jan 22 15:05:45.418 2026] <07:05:33> [l2ap:bCAPKIdx] 08
+[Thu Jan 22 15:05:45.421 2026] <07:05:33> [l2: DisIssPK] 16 (0x10)
+[Thu Jan 22 15:05:45.421 2026] <07:05:33> [l2: EMV_CAS_OfflineDataAuth, Rtn] 16 (0x10)
+[Thu Jan 22 15:05:45.432 2026] <07:05:33> [l2ap:  ODA : PP_iAuthentication, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.436 2026] <07:05:33> [l2ap:  perform PR] 1 (0x1)
+[Thu Jan 22 15:05:45.436 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 40713 (0x9F09)
+[Thu Jan 22 15:05:45.440 2026] <07:05:33> [l2ap:  Term Data Len] 2 (0x2)
+[Thu Jan 22 15:05:45.450 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 0002
+[Thu Jan 22 15:05:45.454 2026] <07:05:33> [l2ap:  PR : APP VERSION Num] 1 (0x1)
+[Thu Jan 22 15:05:45.454 2026] <07:05:33> [l2ap:  PR : APP VERSION len] 2 (0x2)
+[Thu Jan 22 15:05:45.458 2026] <07:05:33> [l2ap:  PR : APP VERSION] 0002
+[Thu Jan 22 15:05:45.468 2026] <07:05:33> [l2: Enter PP_iProcessingRestrictions, iAppVerNum] 1 (0x1)
+[Thu Jan 22 15:05:45.471 2026] <07:05:33> [l2:  bFlags] 8 (0x8)
+[Thu Jan 22 15:05:45.471 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 40768 (0x9F40)
+[Thu Jan 22 15:05:45.482 2026] <07:05:33> [l2ap:  Term Data Len] 5 (0x5)
+[Thu Jan 22 15:05:45.486 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] F000F0A001
+[Thu Jan 22 15:05:45.490 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 156 (0x9C)
+[Thu Jan 22 15:05:45.500 2026] <07:05:33> [l2ap:  Term Data Len] 1 (0x1)
+[Thu Jan 22 15:05:45.504 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 01
+[Thu Jan 22 15:05:45.504 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 40730 (0x9F1A)
+[Thu Jan 22 15:05:45.513 2026] <07:05:33> [l2ap:  Term Data Len] 2 (0x2)
+[Thu Jan 22 15:05:45.517 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 0792
+[Thu Jan 22 15:05:45.517 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 40757 (0x9F35)
+[Thu Jan 22 15:05:45.522 2026] <07:05:33> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:45.530 2026] <07:05:33> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:45.534 2026] <07:05:33> [l2: ]Default Term Type
+[Thu Jan 22 15:05:45.546 2026] <07:05:33> [l2: PR, Term Type] 34 (0x22)
+[Thu Jan 22 15:05:45.550 2026] <07:05:33> [l2: ]AUC, NOT ATMs
+[Thu Jan 22 15:05:45.550 2026] <07:05:33> [l2: CheckYYMMDD] 250301
+[Thu Jan 22 15:05:45.554 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 154 (0x9A)
+[Thu Jan 22 15:05:45.562 2026] <07:05:33> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:45.566 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 000000
+[Thu Jan 22 15:05:45.566 2026] <07:05:33> [l2: CheckYYMMDD] 270630
+[Thu Jan 22 15:05:45.570 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 154 (0x9A)
+[Thu Jan 22 15:05:45.576 2026] <07:05:33> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:45.581 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 000000
+[Thu Jan 22 15:05:45.588 2026] <07:05:33> [l2: EMV_CAS_PR] 0 (0x0)
+[Thu Jan 22 15:05:45.598 2026] <07:05:33> [l2ap:  PR : PP_iProcessingRestrictions Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.603 2026] <07:05:33> [l2ap:  perform CVM] 1 (0x1)
+[Thu Jan 22 15:05:45.603 2026] <07:05:33> [l2: Enter PP_iCardholderVerification] 1 (0x1)
+[Thu Jan 22 15:05:45.612 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 129 (0x81)
+[Thu Jan 22 15:05:45.617 2026] <07:05:33> [l2ap:  Term Data Len] 4 (0x4)
+[Thu Jan 22 15:05:45.617 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 00000141
+[Thu Jan 22 15:05:45.621 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 40755 (0x9F33)
+[Thu Jan 22 15:05:45.624 2026] <07:05:33> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:45.634 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] E0D1C8
+[Thu Jan 22 15:05:45.638 2026] <07:05:33> [l2: CVM_GetTermCAP] E0D1C8
+[Thu Jan 22 15:05:45.638 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 156 (0x9C)
+[Thu Jan 22 15:05:45.646 2026] <07:05:33> [l2ap:  Term Data Len] 1 (0x1)
+[Thu Jan 22 15:05:45.650 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 01
+[Thu Jan 22 15:05:45.657 2026] <07:05:33> [l2: CVM_GetTxnType] 01
+[Thu Jan 22 15:05:45.664 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 24362 (0x5F2A)
+[Thu Jan 22 15:05:45.666 2026] <07:05:33> [l2ap:  Term Data Len] 2 (0x2)
+[Thu Jan 22 15:05:45.672 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] 0949
+[Thu Jan 22 15:05:45.679 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 40768 (0x9F40)
+[Thu Jan 22 15:05:45.684 2026] <07:05:33> [l2ap:  Term Data Len] 5 (0x5)
+[Thu Jan 22 15:05:45.691 2026] <07:05:33> [l2ap:exit APP_fGetTermData, Val] F000F0A001
+[Thu Jan 22 15:05:45.696 2026] <07:05:33> [l2: CVM_GetAddTermCAP] F000F0A001
+[Thu Jan 22 15:05:45.699 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 65393 (0xFF71)
+[Thu Jan 22 15:05:45.704 2026] <07:05:33> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:45.713 2026] <07:05:33> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:45.716 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 40757 (0x9F35)
+[Thu Jan 22 15:05:45.722 2026] <07:05:33> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:45.729 2026] <07:05:33> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:45.733 2026] <07:05:33> [l2: ]Default Term Type
+[Thu Jan 22 15:05:45.733 2026] <07:05:33> [l2: CVM Term Type] 34 (0x22)
+[Thu Jan 22 15:05:45.737 2026] <07:05:33> [l2: is Attended] 1 (0x1)
+[Thu Jan 22 15:05:45.748 2026] <07:05:33> [l2: is Unattended] 0 (0x0)
+[Thu Jan 22 15:05:45.752 2026] <07:05:33> [l2: CVM list] 0000000000000000420141035E0342031F03
+[Thu Jan 22 15:05:45.752 2026] <07:05:33> [l2: CVM Code] 42
+[Thu Jan 22 15:05:45.756 2026] <07:05:33> [l2: CVM Condition] 01
+[Thu Jan 22 15:05:45.766 2026] <07:05:33> [l2: CVM, is TermCap Support] 1 (0x1)
+[Thu Jan 22 15:05:45.770 2026] <07:05:33> [l2: CVM, is Cond Satisfied] 0 (0x0)
+[Thu Jan 22 15:05:45.775 2026] <07:05:33> [l2: CVM Code] 41
+[Thu Jan 22 15:05:45.785 2026] <07:05:33> [l2: CVM Condition] 03
+[Thu Jan 22 15:05:45.789 2026] <07:05:33> [l2: CVM, is TermCap Support] 1 (0x1)
+[Thu Jan 22 15:05:45.789 2026] <07:05:33> [l2: CVM, is Cond Satisfied] 1 (0x1)
+[Thu Jan 22 15:05:45.799 2026] <07:05:33> [l2: CVM_PLAIN_TEXT] 1 (0x1)
+[Thu Jan 22 15:05:45.804 2026] <07:05:33> [l2: Enter sub_PP_iCV SubSeqBypasAndTryCount, CVM Type] 27 (0x1B)
+[Thu Jan 22 15:05:45.804 2026] <07:05:33> [l2: Send] 80CA9F1700
+[Thu Jan 22 15:05:45.834 2026] <07:05:33> [l2: Resp Len] 6 (0x6)
+[Thu Jan 22 15:05:45.839 2026] <07:05:33> [l2: Resp] 9F1701039000
+[Thu Jan 22 15:05:45.848 2026] <07:05:33> [l2: sub_PP_iCV_SubSeqBypasAndTryCounter 1, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:45.852 2026] <07:05:33> [l2: Enter sub_PP_iCV PinEntry, CVM Type] 27 (0x1B)
+[Thu Jan 22 15:05:45.857 2026] <07:05:33> [l2ap:enter APP_iGetPINOffline] 1 (0x1)
+[Thu Jan 22 15:05:45.867 2026] <07:05:33> [l2ap:SCGuardTime] 110 (0x6E)
+[Thu Jan 22 15:05:45.871 2026] <07:05:33> [l2ap:  Go to OnGetPINNotify(OfflinePin), RemainingTries] 3 (0x3)
+[Thu Jan 22 15:05:46.096 2026] <07:05:33> [l2ap:  exit OnGetPINNotify,  DefaultGenPINFun] 1 (0x1)
+[Thu Jan 22 15:05:46.099 2026] <07:05:33> [l2ap:  In Default Get PIN Func] 1 (0x1)
+[Thu Jan 22 15:05:46.105 2026] <07:05:33> [l2ap:enter APP_fGetTermData, Tag] 57173 (0xDF55)
+[Thu Jan 22 15:05:46.113 2026] <07:05:33> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:46.117 2026] <07:05:33> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:46.124 2026] <07:05:33> [l2ap:  isDisalbePINNull] 0 (0x0)
+[Thu Jan 22 15:05:46.476 2026] <07:05:34> [l2ap:enter OnGetPINDigit] 1 (0x1)
+[Thu Jan 22 15:05:46.480 2026] <07:05:34> [l2ap:enter OnGetPINDigit] 1 (0x1)
+[Thu Jan 22 15:05:46.483 2026] <07:05:34> [l2ap:stGetPINPara.usLineLeft_X] 1 (0x1)
+[Thu Jan 22 15:05:46.499 2026] <07:05:34> [l2ap:stGetPINPara.usLinePosition_Y] 3 (0x3)
+[Thu Jan 22 15:05:46.503 2026] <07:05:34> [l2ap:bLineSize] 4 (0x4)
+[Thu Jan 22 15:05:46.771 2026] <07:05:34> [l2ap:enter OnGetPINDigit] 2 (0x2)
+[Thu Jan 22 15:05:46.779 2026] <07:05:34> [l2ap:enter OnGetPINDigit] 2 (0x2)
+[Thu Jan 22 15:05:46.783 2026] <07:05:34> [l2ap:stGetPINPara.usLineLeft_X] 1 (0x1)
+[Thu Jan 22 15:05:46.787 2026] <07:05:34> [l2ap:stGetPINPara.usLinePosition_Y] 3 (0x3)
+[Thu Jan 22 15:05:46.791 2026] <07:05:34> [l2ap:bLineSize] 4 (0x4)
+[Thu Jan 22 15:05:47.493 2026] <07:05:35> [l2ap:enter OnGetPINDigit] 3 (0x3)
+[Thu Jan 22 15:05:47.496 2026] <07:05:35> [l2ap:enter OnGetPINDigit] 3 (0x3)
+[Thu Jan 22 15:05:47.504 2026] <07:05:35> [l2ap:stGetPINPara.usLineLeft_X] 1 (0x1)
+[Thu Jan 22 15:05:47.515 2026] <07:05:35> [l2ap:stGetPINPara.usLinePosition_Y] 3 (0x3)
+[Thu Jan 22 15:05:47.518 2026] <07:05:35> [l2ap:bLineSize] 4 (0x4)
+[Thu Jan 22 15:05:48.029 2026] <07:05:35> [l2ap:enter OnGetPINDigit] 4 (0x4)
+[Thu Jan 22 15:05:48.032 2026] <07:05:35> [l2ap:enter OnGetPINDigit] 4 (0x4)
+[Thu Jan 22 15:05:48.036 2026] <07:05:35> [l2ap:stGetPINPara.usLineLeft_X] 1 (0x1)
+[Thu Jan 22 15:05:48.048 2026] <07:05:35> [l2ap:stGetPINPara.usLinePosition_Y] 3 (0x3)
+[Thu Jan 22 15:05:48.053 2026] <07:05:35> [l2ap:bLineSize] 4 (0x4)
+[Thu Jan 22 15:05:49.010 2026] <07:05:36> [l2ap:  EnterPlainPIN ret] 65 (0x41)
+[Thu Jan 22 15:05:49.127 2026] <07:05:36> [l2: CBAPP_iGetPINOffline Rtn] 0 (0x0)
+[Thu Jan 22 15:05:49.134 2026] <07:05:36> [l2: sub_PP_iCV_PinEntry 1, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:49.139 2026] <07:05:36> [l2ap:enter APP_fGetTermData, Tag] 40755 (0x9F33)
+[Thu Jan 22 15:05:49.149 2026] <07:05:36> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:49.154 2026] <07:05:36> [l2ap:exit APP_fGetTermData, Val] E0D1C8
+[Thu Jan 22 15:05:49.161 2026] <07:05:36> [l2ap:enter APP_fGetTermData, Tag] 40768 (0x9F40)
+[Thu Jan 22 15:05:49.165 2026] <07:05:36> [l2ap:  Term Data Len] 5 (0x5)
+[Thu Jan 22 15:05:49.165 2026] <07:05:36> [l2ap:exit APP_fGetTermData, Val] F000F0A001
+[Thu Jan 22 15:05:49.173 2026] <07:05:36> [l2: Send] 0020008008244435FFFFFFFFFF
+[Thu Jan 22 15:05:49.226 2026] <07:05:36> [l2: Resp Len] 2 (0x2)
+[Thu Jan 22 15:05:49.231 2026] <07:05:36> [l2: Resp] 9000
+[Thu Jan 22 15:05:49.238 2026] <07:05:36> [l2: CVM_Plain_Text Rtn1] 100 (0x64)
+[Thu Jan 22 15:05:49.248 2026] <07:05:36> [l2ap:enter APP_PINVerifyResult, Result] 1 (0x1)
+[Thu Jan 22 15:05:49.252 2026] <07:05:36> [l2ap:  Go to OnOfflinePINVerifyResult] 1 (0x1)
+[Thu Jan 22 15:05:49.252 2026] <07:05:36> [l2ap:  Type] 1 (0x1)
+[Thu Jan 22 15:05:49.268 2026] <07:05:36> [l2ap:enter APP_fGetTermData, Tag] 129 (0x81)
+[Thu Jan 22 15:05:49.271 2026] <07:05:36> [l2ap:  Term Data Len] 4 (0x4)
+[Thu Jan 22 15:05:49.282 2026] <07:05:36> [l2ap:exit APP_fGetTermData, Val] 00000141
+[Thu Jan 22 15:05:49.286 2026] <07:05:36> [l2ap:enter APP_fGetTermData, Tag] 40755 (0x9F33)
+[Thu Jan 22 15:05:49.293 2026] <07:05:36> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:49.297 2026] <07:05:36> [l2ap:exit APP_fGetTermData, Val] E0D1C8
+[Thu Jan 22 15:05:49.297 2026] <07:05:36> [l2: CVM_GetTermCAP] E0D1C8
+[Thu Jan 22 15:05:49.303 2026] <07:05:36> [l2ap:enter APP_fGetTermData, Tag] 156 (0x9C)
+[Thu Jan 22 15:05:49.311 2026] <07:05:36> [l2ap:  Term Data Len] 1 (0x1)
+[Thu Jan 22 15:05:49.315 2026] <07:05:36> [l2ap:exit APP_fGetTermData, Val] 01
+[Thu Jan 22 15:05:49.315 2026] <07:05:36> [l2: CVM_GetTxnType] 01
+[Thu Jan 22 15:05:49.321 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 24362 (0x5F2A)
+[Thu Jan 22 15:05:49.332 2026] <07:05:37> [l2ap:  Term Data Len] 2 (0x2)
+[Thu Jan 22 15:05:49.337 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 0949
+[Thu Jan 22 15:05:49.337 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40768 (0x9F40)
+[Thu Jan 22 15:05:49.345 2026] <07:05:37> [l2ap:  Term Data Len] 5 (0x5)
+[Thu Jan 22 15:05:49.350 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] F000F0A001
+[Thu Jan 22 15:05:49.350 2026] <07:05:37> [l2: CVM_GetAddTermCAP] F000F0A001
+[Thu Jan 22 15:05:49.354 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 65393 (0xFF71)
+[Thu Jan 22 15:05:49.362 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.367 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.367 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40757 (0x9F35)
+[Thu Jan 22 15:05:49.373 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.381 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.386 2026] <07:05:37> [l2: ]Default Term Type
+[Thu Jan 22 15:05:49.386 2026] <07:05:37> [l2: CVM Term Type] 34 (0x22)
+[Thu Jan 22 15:05:49.396 2026] <07:05:37> [l2: is Attended] 1 (0x1)
+[Thu Jan 22 15:05:49.400 2026] <07:05:37> [l2: is Unattended] 0 (0x0)
+[Thu Jan 22 15:05:49.400 2026] <07:05:37> [l2:  CVM Result] 410302
+[Thu Jan 22 15:05:49.407 2026] <07:05:37> [l2:  Need Signature] 0 (0x0)
+[Thu Jan 22 15:05:49.414 2026] <07:05:37> [l2ap:  CVM : PP_iCardholderVerification, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:49.416 2026] <07:05:37> [l2ap:  perform TRM] 1 (0x1)
+[Thu Jan 22 15:05:49.424 2026] <07:05:37> [l2ap:  TRM : Go to OnTotalAmountGet] 1 (0x1)
+[Thu Jan 22 15:05:49.430 2026] <07:05:37> [l2ap:  TRM : OnTotalAmountGet NULL] 1 (0x1)
+[Thu Jan 22 15:05:49.430 2026] <07:05:37> [l2ap:  TRM : last_amount] 0 (0x0)
+[Thu Jan 22 15:05:49.433 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57282 (0xDFC2)
+[Thu Jan 22 15:05:49.441 2026] <07:05:37> [l2ap:  Term Data Len] 1 (0x1)
+[Thu Jan 22 15:05:49.447 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 0A
+[Thu Jan 22 15:05:49.450 2026] <07:05:37> [l2ap:  TRM : TAG TARGET PERCENT, value] 10 (0xA)
+[Thu Jan 22 15:05:49.450 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57283 (0xDFC3)
+[Thu Jan 22 15:05:49.453 2026] <07:05:37> [l2ap:  Term Data Len] 1 (0x1)
+[Thu Jan 22 15:05:49.457 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 14
+[Thu Jan 22 15:05:49.467 2026] <07:05:37> [l2ap:  TRM : TAG MAX TARGET PERCENT, value] 20 (0x14)
+[Thu Jan 22 15:05:49.470 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57284 (0xDFC4)
+[Thu Jan 22 15:05:49.478 2026] <07:05:37> [l2ap:  Term Data Len] 4 (0x4)
+[Thu Jan 22 15:05:49.482 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 00000000
+[Thu Jan 22 15:05:49.486 2026] <07:05:37> [l2ap:  TRM : TAG THRESHHOLD VALUE, value] 0 (0x0)
+[Thu Jan 22 15:05:49.490 2026] <07:05:37> [l2: Enter PP_iRiskManagement] 1 (0x1)
+[Thu Jan 22 15:05:49.500 2026] <07:05:37> [l2:   ulLastAmount] 0 (0x0)
+[Thu Jan 22 15:05:49.503 2026] <07:05:37> [l2:   bTargetPerc] 10 (0xA)
+[Thu Jan 22 15:05:49.512 2026] <07:05:37> [l2:   bMaxTargetPerc] 20 (0x14)
+[Thu Jan 22 15:05:49.516 2026] <07:05:37> [l2:   ulThresholdValue] 0 (0x0)
+[Thu Jan 22 15:05:49.516 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 129 (0x81)
+[Thu Jan 22 15:05:49.521 2026] <07:05:37> [l2ap:  Term Data Len] 4 (0x4)
+[Thu Jan 22 15:05:49.531 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 00000141
+[Thu Jan 22 15:05:49.534 2026] <07:05:37> [l2: TRM, Amount] 321 (0x141)
+[Thu Jan 22 15:05:49.534 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40731 (0x9F1B)
+[Thu Jan 22 15:05:49.545 2026] <07:05:37> [l2ap:  Term Data Len] 4 (0x4)
+[Thu Jan 22 15:05:49.549 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 000003E8
+[Thu Jan 22 15:05:49.549 2026] <07:05:37> [l2: TRM, floor limit] 1000 (0x3E8)
+[Thu Jan 22 15:05:49.554 2026] <07:05:37> [l2: TRM, last amount] 0 (0x0)
+[Thu Jan 22 15:05:49.563 2026] <07:05:37> [l2: TRM, random number] 16 (0x10)
+[Thu Jan 22 15:05:49.567 2026] <07:05:37> [l2: EMV_CAS_TRM, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:49.582 2026] <07:05:37> [l2ap:  TRM : PP_iRiskManagement, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:49.586 2026] <07:05:37> [l2ap:  perform TAA] 1 (0x1)
+[Thu Jan 22 15:05:49.586 2026] <07:05:37> [l2ap:  TAA : Go to OnExceptionFileCheck] 1 (0x1)
+[Thu Jan 22 15:05:49.586 2026] <07:05:37> [l2ap:  TAA : OnExceptionFileCheck NULL] 1 (0x1)
+[Thu Jan 22 15:05:49.589 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57286 (0xDFC6)
+[Thu Jan 22 15:05:49.601 2026] <07:05:37> [l2ap:  Term Data Len] 5 (0x5)
+[Thu Jan 22 15:05:49.606 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 0000000000
+[Thu Jan 22 15:05:49.606 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57287 (0xDFC7)
+[Thu Jan 22 15:05:49.616 2026] <07:05:37> [l2ap:  Term Data Len] 5 (0x5)
+[Thu Jan 22 15:05:49.621 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] FC508C8800
+[Thu Jan 22 15:05:49.621 2026] <07:05:37> [l2: Enter PP_iTermActionAnalysis] 1 (0x1)
+[Thu Jan 22 15:05:49.628 2026] <07:05:37> [l2: Enter PP_iTermActionAnalysisEx] 1 (0x1)
+[Thu Jan 22 15:05:49.633 2026] <07:05:37> [l2:   bFlags] 0 (0x0)
+[Thu Jan 22 15:05:49.636 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40757 (0x9F35)
+[Thu Jan 22 15:05:49.640 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.649 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.654 2026] <07:05:37> [l2: ]Default Term Type
+[Thu Jan 22 15:05:49.654 2026] <07:05:37> [l2: TAA, Term Type] 34 (0x22)
+[Thu Jan 22 15:05:49.662 2026] <07:05:37> [l2: TAA TermType :] 22
+[Thu Jan 22 15:05:49.666 2026] <07:05:37> [l2: TAA Is Offline Only ?] 0 (0x0)
+[Thu Jan 22 15:05:49.666 2026] <07:05:37> [l2: TAA Is Online  Only ?] 0 (0x0)
+[Thu Jan 22 15:05:49.671 2026] <07:05:37> [l2: TAA (Online + Offline)] 1 (0x1)
+[Thu Jan 22 15:05:49.679 2026] <07:05:37> [l2: TAA, TVR       ] 0420000000
+[Thu Jan 22 15:05:49.684 2026] <07:05:37> [l2: TAA, IAC-Denial] 0010D80000
+[Thu Jan 22 15:05:49.687 2026] <07:05:37> [l2: TAA, TAC-Denial] 0000000000
+[Thu Jan 22 15:05:49.694 2026] <07:05:37> [l2: TAA, IAC-Online] BC60249800
+[Thu Jan 22 15:05:49.698 2026] <07:05:37> [l2: TAA, TAC-Online] FC508C8800
+[Thu Jan 22 15:05:49.698 2026] <07:05:37> [l2: TAA apdu.P1 (hex)] 80
+[Thu Jan 22 15:05:49.702 2026] <07:05:37> [l2: PP TAA, Term action] 128 (0x80)
+[Thu Jan 22 15:05:49.713 2026] <07:05:37> [l2ap:  TAA : PP_iTermActionAnalysis, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:49.717 2026] <07:05:37> [l2ap:  perform CAA] 1 (0x1)
+[Thu Jan 22 15:05:49.724 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57280 (0xDFC0)
+[Thu Jan 22 15:05:49.729 2026] <07:05:37> [l2ap:  Term Data Len] 15 (0xF)
+[Thu Jan 22 15:05:49.734 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 9F02065F2A029A039C0195059F3704
+[Thu Jan 22 15:05:49.740 2026] <07:05:37> [l2ap:  CAA : Def TDOL Len] 15 (0xF)
+[Thu Jan 22 15:05:49.746 2026] <07:05:37> [l2ap:  CAA : Def TDOL] 9F02065F2A029A039C0195059F3704
+[Thu Jan 22 15:05:49.746 2026] <07:05:37> [l2ap:  CAA : Go to Event_FirstGenAC_TermDecision] 1 (0x1)
+[Thu Jan 22 15:05:49.750 2026] <07:05:37> [l2ap:  CAA : Event_FirstGenAC_TermDecision NULL] 1 (0x1)
+[Thu Jan 22 15:05:49.754 2026] <07:05:37> [l2: Enter PP_iCardActionAnalysis] 1 (0x1)
+[Thu Jan 22 15:05:49.764 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57134 (0xDF2E)
+[Thu Jan 22 15:05:49.768 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.768 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.772 2026] <07:05:37> [l2: PP CAA, 5A] 5017674250144351
+[Thu Jan 22 15:05:49.782 2026] <07:05:37> [l2: PP CAA, 57] 5017674250144351D27069018163470000000F
+[Thu Jan 22 15:05:49.786 2026] <07:05:37> [l2: GenAC1, action in] 128 (0x80)
+[Thu Jan 22 15:05:49.794 2026] <07:05:37> [l2: GenAC1, TVR] 0420000000
+[Thu Jan 22 15:05:49.797 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40706 (0x9F02)
+[Thu Jan 22 15:05:49.797 2026] <07:05:37> [l2ap:  Term Data Len] 6 (0x6)
+[Thu Jan 22 15:05:49.803 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 000000000321
+[Thu Jan 22 15:05:49.811 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:49.816 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.816 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.816 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40707 (0x9F03)
+[Thu Jan 22 15:05:49.824 2026] <07:05:37> [l2ap:  Term Data Len] 6 (0x6)
+[Thu Jan 22 15:05:49.830 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 000000000000
+[Thu Jan 22 15:05:49.834 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:49.841 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.846 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.851 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40730 (0x9F1A)
+[Thu Jan 22 15:05:49.851 2026] <07:05:37> [l2ap:  Term Data Len] 2 (0x2)
+[Thu Jan 22 15:05:49.854 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 0792
+[Thu Jan 22 15:05:49.862 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:49.866 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.870 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.881 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:49.886 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.886 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.889 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 24362 (0x5F2A)
+[Thu Jan 22 15:05:49.896 2026] <07:05:37> [l2ap:  Term Data Len] 2 (0x2)
+[Thu Jan 22 15:05:49.900 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 0949
+[Thu Jan 22 15:05:49.907 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:49.913 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.916 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.920 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 154 (0x9A)
+[Thu Jan 22 15:05:49.920 2026] <07:05:37> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:49.928 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 000000
+[Thu Jan 22 15:05:49.932 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:49.939 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.947 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.950 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 156 (0x9C)
+[Thu Jan 22 15:05:49.953 2026] <07:05:37> [l2ap:  Term Data Len] 1 (0x1)
+[Thu Jan 22 15:05:49.956 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 01
+[Thu Jan 22 15:05:49.966 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:49.970 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:49.978 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:49.982 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40759 (0x9F37)
+[Thu Jan 22 15:05:49.982 2026] <07:05:37> [l2ap:  Term Data Len] 4 (0x4)
+[Thu Jan 22 15:05:49.985 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] AB9F11D7
+[Thu Jan 22 15:05:49.990 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:50.000 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.003 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.011 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40757 (0x9F35)
+[Thu Jan 22 15:05:50.016 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.016 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.019 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:50.031 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.035 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.035 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:50.040 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.050 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.055 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:50.055 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.062 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.066 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:50.070 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.087 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.097 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40737 (0x9F21)
+[Thu Jan 22 15:05:50.101 2026] <07:05:37> [l2ap:  Term Data Len] 3 (0x3)
+[Thu Jan 22 15:05:50.105 2026] <07:05:37> [l2ap:exit APP_fGetTermData, Val] 000000
+[Thu Jan 22 15:05:50.112 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:50.117 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.117 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.122 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 40828 (0x9F7C)
+[Thu Jan 22 15:05:50.133 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.137 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.137 2026] <07:05:37> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:50.147 2026] <07:05:37> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:50.152 2026] <07:05:37> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:50.152 2026] <07:05:37> [l2: Send] 80AE80004200000000032100000000000007920420000000094900000001AB9F11D70000000000000000000000410302000000000000000000000000000000000000000000000000
+[Thu Jan 22 15:05:50.304 2026] <07:05:37> [l2: Resp Len] 45 (0x2D)
+[Thu Jan 22 15:05:50.313 2026] <07:05:37> [l2: Resp] 77299F2701809F360207149F26086FC32DFB53D5922D9F10120010A500038400000000FFFFFFFFFFFFFFFF9000
+[Thu Jan 22 15:05:50.316 2026] <07:05:37> [l2: Dis GAC 1 Rtn] 0 (0x0)
+[Thu Jan 22 15:05:50.316 2026] <07:05:37> [l2: EMV_CAS_CardActionAnalysis Rtn] 39 (0x27)
+[Thu Jan 22 15:05:50.316 2026] <07:05:38> [l2ap:  CAA : PP_iCardActionAnalysis, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:50.328 2026] <07:05:38> [l2ap:  GenAC1, CID] 128 (0x80)
+[Thu Jan 22 15:05:50.333 2026] <07:05:38> [l2ap:  GenAC1 !! Online] 1 (0x1)
+[Thu Jan 22 15:05:50.333 2026] <07:05:38> [l2ap:  Go to OnTxnOnline] 1 (0x1)
+[Thu Jan 22 15:05:50.339 2026] <07:05:38> [l2ap:  OnTxnOnline NULL] 1 (0x1)
+[Thu Jan 22 15:05:50.345 2026] <07:05:38> [l2ap:  Go to OnTxnResult !! Go Online] 1 (0x1)
+[Thu Jan 22 15:05:50.350 2026] <07:05:38> [l2ap:  Go to OnTxnResult, isSignature] 0 (0x0)
+[Thu Jan 22 15:05:54.466 2026] <07:05:42> [l2ap:enter EMV_TxnCompletion] 4 (0x4)
+[Thu Jan 22 15:05:54.477 2026] <07:05:42> [l2ap: Action] 1 (0x1)
+[Thu Jan 22 15:05:54.481 2026] <07:05:42> [l2ap: AuthorizationCode] 0000
+[Thu Jan 22 15:05:54.481 2026] <07:05:42> [l2ap:enter sub_EmvComplete] 1 (0x1)
+[Thu Jan 22 15:05:54.486 2026] <07:05:42> [l2ap:enter APP_fGetTermData, Tag] 57288 (0xDFC8)
+[Thu Jan 22 15:05:54.495 2026] <07:05:42> [l2ap:  Term Data Len] 5 (0x5)
+[Thu Jan 22 15:05:54.499 2026] <07:05:42> [l2ap:exit APP_fGetTermData, Val] FC508C8800
+[Thu Jan 22 15:05:54.505 2026] <07:05:42> [l2ap:uiScriptLen] 256 (0x100)
+[Thu Jan 22 15:05:54.512 2026] <07:05:42> [l2ap:pbScript] 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[Thu Jan 22 15:05:54.516 2026] <07:05:42> [l2ap:uiIssAuthDataLen] 128 (0x80)
+[Thu Jan 22 15:05:54.520 2026] <07:05:42> [l2ap:pbIssAutData] 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[Thu Jan 22 15:05:54.529 2026] <07:05:42> [l2ap:enter APP_fGetTermData, Tag] 57280 (0xDFC0)
+[Thu Jan 22 15:05:54.533 2026] <07:05:42> [l2ap:  Term Data Len] 15 (0xF)
+[Thu Jan 22 15:05:54.537 2026] <07:05:42> [l2ap:exit APP_fGetTermData, Val] 9F02065F2A029A039C0195059F3704
+[Thu Jan 22 15:05:54.547 2026] <07:05:42> [l2: Enter PP Completion, iAction] 1 (0x1)
+[Thu Jan 22 15:05:54.551 2026] <07:05:42> [l2: EMV Completion, status] 202 (0xCA)
+[Thu Jan 22 15:05:54.559 2026] <07:05:42> [l2: EMV Completion, ARC(8A)] 0000
+[Thu Jan 22 15:05:54.565 2026] <07:05:42> [l2: EMV Completion, IAD(91)] 0000000000000000000000000000000000000000000000000000000000000000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[Thu Jan 22 15:05:54.565 2026] <07:05:42> [l2: EMV Completion, IssuerScript] 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[Thu Jan 22 15:05:54.570 2026] <07:05:42> [l2: In IssuerToCardScript, tag] 113 (0x71)
+[Thu Jan 22 15:05:54.570 2026] <07:05:42> [l2: Script_Len] 256 (0x100)
+[Thu Jan 22 15:05:54.580 2026] <07:05:42> [l2: Script In] 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[Thu Jan 22 15:05:54.585 2026] <07:05:42> [l2ap:enter APP_fGetTermData, Tag] 57270 (0xDFB6)
+[Thu Jan 22 15:05:54.593 2026] <07:05:42> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:54.593 2026] <07:05:42> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:54.597 2026] <07:05:42> [l2: IssuerScriprLimit] 2048 (0x800)
+[Thu Jan 22 15:05:54.602 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.610 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.614 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.621 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.626 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.631 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.631 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.638 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.646 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.651 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.651 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.660 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.665 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.665 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.669 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.681 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.683 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.683 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.691 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.696 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.702 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.710 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.710 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.715 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.721 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.728 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.728 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.732 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.735 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.746 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.749 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.754 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.765 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.768 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.776 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.781 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.781 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.785 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.794 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.798 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.802 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.810 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.814 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.818 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.825 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.829 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.835 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.838 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.849 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.853 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.853 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.863 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.867 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.874 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.874 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.879 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.879 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.885 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.888 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.898 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.902 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.910 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.915 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.915 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.921 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.926 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.931 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.931 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.935 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.946 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.949 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.954 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.965 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.968 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.968 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.975 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.980 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.986 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.995 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.999 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:54.999 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.003 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.013 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.016 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.023 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.028 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.028 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.033 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.038 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.048 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.052 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.059 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.063 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.063 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.070 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.079 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.084 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.084 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.091 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.096 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.096 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.104 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.115 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.119 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.119 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.150 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.164 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.169 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.180 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.183 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.183 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.190 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.196 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.203 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.213 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.216 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.216 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.216 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.225 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.229 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.229 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.235 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.246 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.249 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.249 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.257 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.261 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.265 2026] <07:05:42> [l2: One script] 0000
+[Thu Jan 22 15:05:55.268 2026] <07:05:42> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:55.276 2026] <07:05:42> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.280 2026] <07:05:42> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.283 2026] <07:05:42> [l2ap:enter APP_fGetTermData, Tag] 138 (0x8A)
+[Thu Jan 22 15:05:55.287 2026] <07:05:42> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.298 2026] <07:05:42> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.302 2026] <07:05:42> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:55.302 2026] <07:05:42> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.310 2026] <07:05:42> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.314 2026] <07:05:42> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:55.319 2026] <07:05:43> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.322 2026] <07:05:43> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.333 2026] <07:05:43> [l2ap:enter APP_fGetTermData, Tag] 40759 (0x9F37)
+[Thu Jan 22 15:05:55.336 2026] <07:05:43> [l2ap:  Term Data Len] 4 (0x4)
+[Thu Jan 22 15:05:55.336 2026] <07:05:43> [l2ap:exit APP_fGetTermData, Val] AB9F11D7
+[Thu Jan 22 15:05:55.343 2026] <07:05:43> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:55.348 2026] <07:05:43> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.355 2026] <07:05:43> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.359 2026] <07:05:43> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:55.364 2026] <07:05:43> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.364 2026] <07:05:43> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.367 2026] <07:05:43> [l2ap:enter APP_fGetTermData, Tag] 40706 (0x9F02)
+[Thu Jan 22 15:05:55.379 2026] <07:05:43> [l2ap:  Term Data Len] 6 (0x6)
+[Thu Jan 22 15:05:55.382 2026] <07:05:43> [l2ap:exit APP_fGetTermData, Val] 000000000321
+[Thu Jan 22 15:05:55.382 2026] <07:05:43> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:55.389 2026] <07:05:43> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.395 2026] <07:05:43> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.398 2026] <07:05:43> [l2ap:enter APP_fGetTermData, Tag] 40707 (0x9F03)
+[Thu Jan 22 15:05:55.405 2026] <07:05:43> [l2ap:  Term Data Len] 6 (0x6)
+[Thu Jan 22 15:05:55.412 2026] <07:05:43> [l2ap:exit APP_fGetTermData, Val] 000000000000
+[Thu Jan 22 15:05:55.416 2026] <07:05:43> [l2ap:enter APP_fGetTermData, Tag] 57155 (0xDF43)
+[Thu Jan 22 15:05:55.422 2026] <07:05:43> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.429 2026] <07:05:43> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.429 2026] <07:05:43> [l2: Send] 80AE4000290000000000000000000000000420000000AB9F11D7000000000000000000000000032100000000000000
+[Thu Jan 22 15:05:55.554 2026] <07:05:43> [l2: Resp Len] 45 (0x2D)
+[Thu Jan 22 15:05:55.561 2026] <07:05:43> [l2: Resp] 77299F2701009F360207149F26084C29375501E99F749F101200102500038400000000FFFFFFFFFFFFFFFF9000
+[Thu Jan 22 15:05:55.564 2026] <07:05:43> [l2: Dis_GAC@GenAC2] 0 (0x0)
+[Thu Jan 22 15:05:55.568 2026] <07:05:43> [l2: In IssuerToCardScript, tag] 114 (0x72)
+[Thu Jan 22 15:05:55.579 2026] <07:05:43> [l2: Script_Len] 256 (0x100)
+[Thu Jan 22 15:05:55.584 2026] <07:05:43> [l2: Script In] 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[Thu Jan 22 15:05:55.584 2026] <07:05:43> [l2ap:enter APP_fGetTermData, Tag] 57270 (0xDFB6)
+[Thu Jan 22 15:05:55.588 2026] <07:05:43> [l2ap:Go to OnTerminalDataGet] 1 (0x1)
+[Thu Jan 22 15:05:55.600 2026] <07:05:43> [l2ap:OnTerminalDataGet NULL !!] 1 (0x1)
+[Thu Jan 22 15:05:55.602 2026] <07:05:43> [l2: IssuerScriprLimit] 2048 (0x800)
+[Thu Jan 22 15:05:55.602 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.611 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.615 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.622 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.628 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.633 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.633 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.636 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.647 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.650 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.650 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.657 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.664 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.667 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.674 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.680 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.680 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.684 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.688 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.700 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.704 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.714 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.714 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.718 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.718 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.722 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.732 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.735 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.735 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.743 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.747 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.750 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.762 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.765 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.771 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.776 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.781 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.787 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.796 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.796 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.800 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.803 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.813 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.818 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.826 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.829 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.829 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.833 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.837 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.847 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.851 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.859 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.864 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.864 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.867 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.879 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.883 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.883 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.894 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.898 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.898 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.905 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.910 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.918 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.921 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.931 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.936 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.936 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.936 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.943 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.948 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.954 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.962 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.962 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.965 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.969 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.976 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.981 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.985 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.993 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.998 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:55.998 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.002 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.012 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.016 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.019 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.029 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.032 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.037 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.047 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.050 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.050 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.054 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.060 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.068 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.068 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.075 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.079 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.084 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.087 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.098 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.101 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.101 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.105 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.110 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.115 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.119 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.129 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.132 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.139 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.144 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.149 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.153 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.153 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.172 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.178 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.181 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.185 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.196 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.199 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.199 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.205 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.211 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.218 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.227 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.230 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.230 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.234 2026] <07:05:43> [l2: One script] 0000
+[Thu Jan 22 15:05:56.239 2026] <07:05:43> [l2: IssuerScript status] 0 (0x0)
+[Thu Jan 22 15:05:56.245 2026] <07:05:43> [l2: ISR] 
+[Thu Jan 22 15:05:56.248 2026] <07:05:43> [l2: EMV_CAS_Completion Rtn] 203 (0xCB)
+[Thu Jan 22 15:05:56.255 2026] <07:05:43> [l2: Issuer Script Result] 
+[Thu Jan 22 15:05:56.259 2026] <07:05:43> [l2ap:PP_iCompletion] 0 (0x0)
+[Thu Jan 22 15:05:56.263 2026] <07:05:43> [l2: Enter PP_iWriteDataStorage] 1 (0x1)
+[Thu Jan 22 15:05:56.266 2026] <07:05:43> [l2: ]EMV_CAS_WriteDataStorage Data Storage not enabled
+[Thu Jan 22 15:05:56.270 2026] <07:05:43> [l2ap:PP_iWriteDataStorage] 0 (0x0)
+[Thu Jan 22 15:05:56.280 2026] <07:05:43> [l2ap:uiIssuerScriptResultLen] 0 (0x0)
+[Thu Jan 22 15:05:56.284 2026] <07:05:43> [l2ap:baIssuerScriptResult] 
+[Thu Jan 22 15:05:56.293 2026] <07:05:43> [l2ap:script_rsp_len] 0 (0x0)
+[Thu Jan 22 15:05:56.297 2026] <07:05:43> [l2ap:  sub_EmvComplete, Rtn] 0 (0x0)
+[Thu Jan 22 15:05:56.297 2026] <07:05:43> [l2ap:  CID 2] 0 (0x0)
+[Thu Jan 22 15:05:56.300 2026] <07:05:43> [l2ap:  Go to OnTxnResult(complete) !! Decline] 1 (0x1)
+[Thu Jan 22 15:05:56.305 2026] <07:05:43> [l2ap:  Go to OnTxnResult(complete) !! signature(D)] 0 (0x0)
+[Thu Jan 22 15:05:56.347 2026] <07:05:44> [l2ap:exit EMV_TxnCompletion rtn] 0 (0x0)
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25978 7:5:22 DebugFiles/appmain.cpp-00040:main-Entry
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25983 7:5:22 CTxnProcess.cpp-00084:EMVInit-Entry
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25985 7:5:23 CTxnProcess.cpp-00100:EMVInit-Exit, RetCode:0x0000
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25986 7:5:23 CTxnProcess.cpp-00118:EMVCLInit-Entry
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25988 7:5:23 CTxnProcess.cpp-00157:EMVCLInit-Exit, RetCode:0x0000
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25989 7:5:25 CDetectCard.cpp-00142:DetectCardProc-Entry
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25991 7:5:25 CDetectCard.cpp-00184:DetectCardProc-Exit, RetCode:0x0002
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25992 7:5:25 DebugFiles/appmain.cpp-00136:1
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25993 7:5:25 CTxnProcess.cpp-00215:EMVProc-Entry
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25995 7:5:25 CEMVProc.cpp-00038:EMVAPSelect-Entry
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25996 7:5:26 CallbackFunction.cpp-00213:OnAppSelectedConfirm-Entry
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25998 7:5:26 CallbackFunction.cpp-00222:MASTERCARD
+[Thu Jan 22 15:06:00.836 2026] 2026-01-22_07:05:47.25999 7:5:27 CallbackFunction.cpp-00234:OnAppSelectedConfirm-Exit, RetCode:0x0000
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26001 7:5:27 CallbackFunction.cpp-00128:OnTxnDataGet-Entry
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26002 7:5:27 CallbackFunction.cpp-00130:Enter OnTxnDataGet
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26004 7:5:31 CallbackFunction.cpp-00139:Transaction Details:
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26005 7:5:31 CallbackFunction.cpp-00140:Version: 1
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26007 7:5:31 CallbackFunction.cpp-00141:Amount: 321
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26008 7:5:31 CallbackFunction.cpp-00142:POS Entry Mode: 00
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26032 7:5:31 CallbackFunction.cpp-00143:Transaction Type: 01
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26035 7:5:31 CallbackFunction.cpp-00144:Transaction Date: 
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26037 7:5:31 CallbackFunction.cpp-00145:Transaction Time: 
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26039 7:5:31 CallbackFunction.cpp-00146:Force Online: 0
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26040 7:5:31 CallbackFunction.cpp-00148:OnTxnDataGet-Exit, RetCode:0x0000
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26041 enter Hex2Str
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26043 begin for loop
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26044 end for loop
+[Thu Jan 22 15:06:00.852 2026] 2026-01-22_07:05:47.26046 7:5:32 CEMVProc.cpp-00059:PAN:5017674250144351
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26047 enter Hex2Str
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26049 begin for loop
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26050 end for loop
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26051 7:5:32 CEMVProc.cpp-00061:AID:A000000004101051
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26053 7:5:32 CEMVProc.cpp-00062:Lable:MASTERCARD
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26054 7:5:32 CEMVProc.cpp-00073:EMVAPSelect-Exit, RetCode:0x0001
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26056 7:5:32 CEMVProc.cpp-00091:EMVTxnPerform-Entry
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26057 7:5:33 CallbackFunction.cpp-00261:OnGetPINNotify-Entry
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26059 7:5:33 CallbackFunction.cpp-00262:byPINType:01
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26060 7:5:33 CallbackFunction.cpp-00284:Enter Offline PIN:
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26062 7:5:33 CallbackFunction.cpp-00298:OnGetPINNotify-Exit, RetCode:0x0001
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26063 7:5:36 CallbackFunction.cpp-00372:OnOfflinePINVerifyResult-Entry
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26065 7:5:36 CallbackFunction.cpp-00377:PIN Verify OK
+[Thu Jan 22 15:06:00.867 2026] 2026-01-22_07:05:47.26098 7:5:36 CallbackFunction.cpp-00394:OnOfflinePINVerifyResult-Exit, RetCode:0x0001
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26101 7:5:38 CallbackFunction.cpp-00564:OnTxnResult-Entry
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26103 7:5:38 CallbackFunction.cpp-00566:OnTxnResult:03
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26104 7:5:38 CallbackFunction.cpp-00579:OnTxnResult-Exit, RetCode:0x0003
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26106 7:5:38 CEMVProc.cpp-00102:TxnPerform ret = 0304
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26107 7:5:38 CEMVProc.cpp-00116:Txn Online in external method
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26109 7:5:42 CEMVProc.cpp-00142:Before Completion: 
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26110 7:5:43 CallbackFunction.cpp-00564:OnTxnResult-Entry
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26112 7:5:44 CallbackFunction.cpp-00566:OnTxnResult:02
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26113 7:5:44 CallbackFunction.cpp-00574:OnTxnResult:DECLINE
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26115 7:5:44 CallbackFunction.cpp-00579:OnTxnResult-Exit, RetCode:0x0002
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26116 7:5:44 CEMVProc.cpp-00144:After Completion: 
+[Thu Jan 22 15:06:00.882 2026] 2026-01-22_07:05:47.26117 7:5:48 CEMVProc.cpp-00152:TxnPerform OK
+[Thu Jan 22 15:06:00.890 2026] 2026-01-22_07:05:47.26119 7:5:48 CEMVProc.cpp-00174:EMVTxnPerform-Exit, RetCode:0x0001
+[Thu Jan 22 15:06:00.890 2026] 2026-01-22_07:05:47.26120 7:5:48 CTxnProcess.cpp-00230:EMVProc-Exit, RetCode:0x0001
+[Thu Jan 22 15:06:00.890 2026] 2026-01-22_07:05:47.26122 7:5:48 DebugFiles/appmain.cpp-00139:1
+[Thu Jan 22 15:06:00.890 2026] 2026-01-22_07:05:47.31540 + pwd
+[Thu Jan 22 15:06:00.890 2026] 2026-01-22_07:05:47.31883 + app_home=/home/EMV_sample
+[Thu Jan 22 15:06:00.890 2026] 2026-01-22_07:05:47.31948 + app_workdir=/home/EMV_sample/app
+[Thu Jan 22 15:06:00.890 2026] 2026-01-22_07:05:47.32015 + mountpoint -q /home/EMV_sample/app
+[Thu Jan 22 15:06:00.895 2026] 2026-01-22_07:05:47.32932 + mountpoint -q /home/EMV_sample/app
+[Thu Jan 22 15:06:00.900 2026] 2026-01-22_07:05:47.34114 + echo 0
+[Thu Jan 22 15:06:00.900 2026] 2026-01-22_07:05:47.34118 + echo 0

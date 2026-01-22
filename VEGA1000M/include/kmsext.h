@@ -1,0 +1,38 @@
+#ifndef __KMSEXT_H__
+#define __KMSEXT_H__
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/**
+ * Common Area
+ */
+#define KMS2_COMMON_KEY_SETS_START 0xC000
+#define KMS2_COMMON_KEY_SETS_END   0xCFFF
+/**
+ * Key Type
+ */
+#define KMS2_KEYTYPE_3DES	0x01
+#define KMS2_KEYTYPE_3DES_DUKPT 0x02
+#define KMS2_KEYTYPE_AES	0x03
+#define KMS2_KEYTYPE_RSA	0x04
+#define KMS2_KEYTYPE_ECC    0x05
+#define KMS2_KEYTYPE_AES_DUKPT 0x07
+/**
+ * Key Attribute
+ */
+#define KMS2_KEYATTRIBUTE_PIN	       0x00000001
+#define KMS2_KEYATTRIBUTE_MAC	       0x00000002
+#define KMS2_KEYATTRIBUTE_ENCRYPT      0x00000004
+#define KMS2_KEYATTRIBUTE_DECRYPT      0x00000008
+#define KMS2_KEYATTRIBUTE_KBPK	       0x00000010
+#define KMS2_KEYATTRIBUTE_AS_MASTERKEY 0x00000040
+#define KMS2_KEYATTRIBUTE_SK_ENCRYPT   0x00000080
+#define KMS2_KEYATTRIBUTE_KPK	       0x00010000
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* __KMSEXT_H__ */

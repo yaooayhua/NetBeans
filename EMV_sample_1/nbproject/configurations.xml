@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configurationDescriptor version="100">
+  <logicalFolder name="root" displayName="root" projectFiles="true" kind="ROOT">
+    <logicalFolder name="DebugFiles" displayName="DebugFiles" projectFiles="true">
+      <itemPath>DebugFiles/ByteStream.h</itemPath>
+      <itemPath>DebugFiles/CPCommon.h</itemPath>
+      <itemPath>DebugFiles/Common.h</itemPath>
+      <itemPath>DebugFiles/DebugInfo.cpp</itemPath>
+      <itemPath>DebugFiles/DebugInfo.h</itemPath>
+      <itemPath>DebugFiles/ErrorCode.h</itemPath>
+      <itemPath>DebugFiles/StdafxHead.h</itemPath>
+      <itemPath>DebugFiles/demo.cpp</itemPath>
+    </logicalFolder>
+    <logicalFolder name="HeaderFiles"
+                   displayName="Header Files"
+                   projectFiles="true">
+    </logicalFolder>
+    <logicalFolder name="ResourceFiles"
+                   displayName="Resource Files"
+                   projectFiles="true">
+      <itemPath>CDetectCard.h</itemPath>
+      <itemPath>CEMVCLProc.h</itemPath>
+      <itemPath>CEMVProc.h</itemPath>
+      <itemPath>CMSRProc.h</itemPath>
+      <itemPath>CTxnProcess.h</itemPath>
+      <itemPath>CUI.h</itemPath>
+      <itemPath>CallbackFunction.h</itemPath>
+      <itemPath>FunBase.h</itemPath>
+      <itemPath>PublicFun.h</itemPath>
+    </logicalFolder>
+    <logicalFolder name="SourceFiles"
+                   displayName="Source Files"
+                   projectFiles="true">
+      <itemPath>CDetectCard.cpp</itemPath>
+      <itemPath>CEMVCLProc.cpp</itemPath>
+      <itemPath>CEMVProc.cpp</itemPath>
+      <itemPath>CMSRProc.cpp</itemPath>
+      <itemPath>CTxnProcess.cpp</itemPath>
+      <itemPath>CUI.cpp</itemPath>
+      <itemPath>CallbackFunction.cpp</itemPath>
+      <itemPath>FunBase.cpp</itemPath>
+      <itemPath>PublicFun.cpp</itemPath>
+      <itemPath>DebugFiles/appmain.cpp</itemPath>
+    </logicalFolder>
+    <logicalFolder name="ExternalFiles"
+                   displayName="Important Files"
+                   projectFiles="false">
+    </logicalFolder>
+  </logicalFolder>
+  <sourceRootList>
+    <Elem>DebugFiles</Elem>
+  </sourceRootList>
+  <projectmakefile>NbMakefile</projectmakefile>
+  <confs>
+    <conf name="Release" type="1">
+      <toolsSet>
+        <compilerSet>OE-Gnueabi_1|OE-Gnueabi</compilerSet>
+        <dependencyChecking>false</dependencyChecking>
+        <rebuildPropChanged>false</rebuildPropChanged>
+      </toolsSet>
+      <compileType>
+        <cTool>
+          <developmentMode>5</developmentMode>
+          <commandlineTool>arm-oe-linux-gnueabi-gcc</commandlineTool>
+          <incDir>
+            <pElem>C:/Program Files/Castles/VEGA1000/include</pElem>
+            <pElem>C:/Program Files (x86)/Castles/VEGA1000/include</pElem>
+            <pElem>.</pElem>
+          </incDir>
+          <commandLine>"-I${SDKV1INC}" -fsigned-char -Wundef -Wstrict-prototypes -Wno-trigraphs -Wimplicit -Wformat</commandLine>
+        </cTool>
+        <ccTool>
+          <developmentMode>5</developmentMode>
+          <commandlineTool>arm-oe-linux-gnueabi-g++</commandlineTool>
+          <incDir>
+            <pElem>C:/Program Files/Castles/VEGA1000/include</pElem>
+            <pElem>C:/Program Files (x86)/Castles/VEGA1000/include</pElem>
+            <pElem>DebugFiles</pElem>
+          </incDir>
+          <commandLine>"-I${SDKV1INC}" -fsigned-char -Wundef -Wno-trigraphs -Wimplicit -Wformat</commandLine>
+          <preprocessorList>
+            <Elem>CTOS_API</Elem>
+          </preprocessorList>
+        </ccTool>
+        <linkerTool>
+          <output>dist/V1/App/EMV_sample</output>
+          <linkerAddLib>
+            <pElem>../../../FW/V1M_9W10_EMV_VA417_EMVCL_VA225/VEGA1000M/lib</pElem>
+            <pElem>../../../lib_cp3.0</pElem>
+          </linkerAddLib>
+          <linkerDynSerch>
+            <pElem>.</pElem>
+          </linkerDynSerch>
+          <commandlineTool>arm-oe-linux-gnueabi-g++</commandlineTool>
+          <linkerLibItems>
+            <linkerLibLibItem>pthread</linkerLibLibItem>
+            <linkerLibLibItem>dl</linkerLibLibItem>
+            <linkerLibLibItem>ctosapi</linkerLibLibItem>
+            <linkerLibLibItem>z</linkerLibLibItem>
+            <linkerLibLibItem>freetype</linkerLibLibItem>
+            <linkerLibLibItem>caemvl2</linkerLibLibItem>
+            <linkerLibLibItem>caemvl2ap</linkerLibLibItem>
+            <linkerLibLibItem>caclmdl</linkerLibLibItem>
+            <linkerLibLibItem>caclmdl</linkerLibLibItem>
+            <linkerLibLibItem>caemvl2</linkerLibLibItem>
+            <linkerLibLibItem>ctosapi</linkerLibLibItem>
+            <linkerLibLibItem>caclmdl</linkerLibLibItem>
+            <linkerLibLibItem>caemvl2</linkerLibLibItem>
+            <linkerLibLibItem>comm</linkerLibLibItem>
+            <linkerLibLibItem>misc</linkerLibLibItem>
+            <linkerLibLibItem>miscex</linkerLibLibItem>
+          </linkerLibItems>
+          <commandLine>-L . "-L${SDKV1LIB}" "-L${SDKV1LIBN}"</commandLine>
+        </linkerTool>
+      </compileType>
+      <item path="CDetectCard.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CDetectCard.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CEMVCLProc.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CEMVCLProc.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CEMVProc.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CEMVProc.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CMSRProc.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CMSRProc.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CTxnProcess.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CTxnProcess.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CUI.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CUI.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CallbackFunction.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CallbackFunction.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/ByteStream.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/CPCommon.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/Common.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/DebugInfo.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="DebugFiles/DebugInfo.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/ErrorCode.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/StdafxHead.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/appmain.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="DebugFiles/demo.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="FunBase.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="FunBase.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="PublicFun.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="PublicFun.h" ex="false" tool="3" flavor2="0">
+      </item>
+    </conf>
+    <conf name="Debug" type="1">
+      <toolsSet>
+        <compilerSet>OE-Gnueabi|OE-Gnueabi</compilerSet>
+        <dependencyChecking>false</dependencyChecking>
+        <rebuildPropChanged>false</rebuildPropChanged>
+      </toolsSet>
+      <compileType>
+        <cTool>
+          <commandlineTool>arm-oe-linux-gnueabi-gcc</commandlineTool>
+          <incDir>
+            <pElem>C:/Program Files/Castles/VEGA1000/include</pElem>
+            <pElem>C:/Program Files (x86)/Castles/VEGA1000/include</pElem>
+          </incDir>
+          <commandLine>"-I${SDKV1INC}" -fsigned-char -Wundef -Wstrict-prototypes -Wno-trigraphs -Wimplicit -Wformat</commandLine>
+        </cTool>
+        <ccTool>
+          <commandlineTool>arm-oe-linux-gnueabi-g++</commandlineTool>
+          <incDir>
+            <pElem>C:/Program Files/Castles/VEGA1000/include</pElem>
+            <pElem>C:/Program Files (x86)/Castles/VEGA1000/include</pElem>
+          </incDir>
+          <commandLine>"-I${SDKV1INC}" -fsigned-char -Wundef -Wno-trigraphs -Wimplicit -Wformat</commandLine>
+        </ccTool>
+        <linkerTool>
+          <output>dist/V1/Debug/EMV_sample</output>
+          <commandlineTool>arm-oe-linux-gnueabi-g++</commandlineTool>
+          <linkerLibItems>
+            <linkerLibLibItem>pthread</linkerLibLibItem>
+            <linkerLibLibItem>dl</linkerLibLibItem>
+            <linkerLibLibItem>ctosapi</linkerLibLibItem>
+            <linkerLibLibItem>z</linkerLibLibItem>
+            <linkerLibLibItem>freetype</linkerLibLibItem>
+            <linkerLibLibItem>caemvl2ap</linkerLibLibItem>
+            <linkerLibLibItem>caemvl2</linkerLibLibItem>
+            <linkerLibLibItem>caclmdl</linkerLibLibItem>
+          </linkerLibItems>
+          <commandLine>-L . "-L${SDKV1LIB}" "-L${SDKV1LIBN}"</commandLine>
+        </linkerTool>
+      </compileType>
+      <item path="CDetectCard.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CDetectCard.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CEMVCLProc.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CEMVCLProc.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CEMVProc.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CEMVProc.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CMSRProc.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CMSRProc.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CTxnProcess.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CTxnProcess.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CUI.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CUI.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="CallbackFunction.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="CallbackFunction.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/ByteStream.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/CPCommon.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/Common.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/DebugInfo.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="DebugFiles/DebugInfo.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/ErrorCode.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/StdafxHead.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="DebugFiles/appmain.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="DebugFiles/demo.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="FunBase.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="FunBase.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="PublicFun.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="PublicFun.h" ex="false" tool="3" flavor2="0">
+      </item>
+    </conf>
+  </confs>
+</configurationDescriptor>
